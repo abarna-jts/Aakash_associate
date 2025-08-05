@@ -4,7 +4,7 @@
 <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
 <link href="assets/css/services.css" rel="stylesheet">
 
-<section class="page-title">
+<!-- <section class="page-title">
     <div class="page-title_bg-image" style="background-image:url(assets/images/background/3.jpg)"></div>
     <div class="page-title_shape-one" style="background-image:url(assets/images/background/page-title-1.png)"></div>
     <div class="page-title_shape-two" style="background-image:url(assets/images/background/page-title-2.png)"></div>
@@ -14,6 +14,20 @@
             <li><a href="index.php">Home</a></li>
             <li>OPC Registration</li>
         </ul>
+    </div>
+</section> -->
+
+<section class="page-title">
+    <!-- <div class="page-title_big-title">About Us</div> -->
+    <div class="page-title_bg-image" style="background-image:url(assets/images/background/3.jpg)"></div>
+    <div class="page-title_shape-one" style="background-image:url(assets/images/background/page-title-1.png)"></div>
+    <div class="page-title_shape-two" style="background-image:url(assets/images/background/page-title-2.png)"></div>
+    <div class="auto-container">
+        <h1>Sole Proprietorship</h1>
+        <!-- <ul class="bread-crumb clearfix">
+            <li><a href="index.php">Home</a></li>
+            <li>Company Registration</li>
+        </ul> -->
     </div>
 </section>
 

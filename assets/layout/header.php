@@ -376,6 +376,7 @@
 											<div class="navbar-collapse collapse clearfix" id="navbarSupportedContent">
 												<ul class="navigation clearfix">
 													<li><a href="index.php">HOME</a></li>
+													<li><a href="about_us.php">ABOUT</a></li>
 													<li class="dropdown has-mega-menu"><a href="#">I WANT TO STEP INTO</a>
 														<div class="mega-menu">
 															<div class="mega-menu-bar row clearfix">
@@ -428,7 +429,7 @@
 															</div>
 														</div>
 													</li>
-													<li><a href="about_us.php">ABOUT</a></li>
+													
 													<li><a href="career.php">CAREER</a></li>
 												</ul>
 											</div>

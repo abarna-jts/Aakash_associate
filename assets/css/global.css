@@ -829,7 +829,7 @@ img{
 .sec-title_heading{
 	margin-top: 15px; 
     color: var(--black-color);
-    color: #FF7F00;
+    /* color: #FF7F00; */
     text-transform: capitalize; 
 }
 
