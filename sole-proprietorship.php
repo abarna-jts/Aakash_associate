@@ -87,65 +87,65 @@
                 <div class="includes-grid">
                     <div class="include-item" data-aos="fade-up" data-aos-delay="100">
                         <div class="include-icon">
-                            <i class="fas fa-check-circle"></i>
+                            <img src="assets/images/icons/list_icon.png" alt="">
                         </div>
-                        <h3>Name approval</h3>
+                        <p>Name approval</p>
                     </div>
-                    
+
                     <div class="include-item" data-aos="fade-up" data-aos-delay="150">
                         <div class="include-icon">
-                            <i class="fas fa-check-circle"></i>
+                            <img src="assets/images/icons/list_icon.png" alt="">
                         </div>
-                        <h3>Digital Signature Certificate (DSC) token for director/promoter</h3>
+                        <p>Digital Signature Certificate (DSC) token for director/promoter</p>
                     </div>
-                    
+
                     <div class="include-item" data-aos="fade-up" data-aos-delay="200">
                         <div class="include-icon">
-                            <i class="fas fa-check-circle"></i>
+                            <img src="assets/images/icons/list_icon.png" alt="">
                         </div>
-                        <h3>Director Identification Number (DIN)</h3>
+                        <p>Director Identification Number (DIN)</p>
                     </div>
-                    
+
                     <div class="include-item" data-aos="fade-up" data-aos-delay="250">
                         <div class="include-icon">
-                            <i class="fas fa-check-circle"></i>
+                            <img src="assets/images/icons/list_icon.png" alt="">
                         </div>
-                        <h3>Certificate of Incorporation</h3>
+                        <p>Certificate of Incorporation</p>
                     </div>
-                    
+
                     <div class="include-item" data-aos="fade-up" data-aos-delay="300">
                         <div class="include-icon">
-                            <i class="fas fa-check-circle"></i>
+                            <img src="assets/images/icons/list_icon.png" alt="">
                         </div>
-                        <h3>Memorandum and Articles of Association</h3>
+                        <p>Memorandum and Articles of Association</p>
                     </div>
-                    
+
                     <div class="include-item" data-aos="fade-up" data-aos-delay="350">
                         <div class="include-icon">
-                            <i class="fas fa-check-circle"></i>
+                            <img src="assets/images/icons/list_icon.png" alt="">
                         </div>
-                        <h3>Company e-PAN and TAN</h3>
+                        <p>Company e-PAN and TAN</p>
                     </div>
-                    
+
                     <div class="include-item" data-aos="fade-up" data-aos-delay="400">
                         <div class="include-icon">
-                            <i class="fas fa-check-circle"></i>
+                            <img src="assets/images/icons/list_icon.png" alt="">
                         </div>
-                        <h3>GST Registration</h3>
+                        <p>GST Registration</p>
                     </div>
-                    
+
                     <div class="include-item" data-aos="fade-up" data-aos-delay="450">
                         <div class="include-icon">
-                            <i class="fas fa-check-circle"></i>
+                            <img src="assets/images/icons/list_icon.png" alt="">
                         </div>
-                        <h3>Establishment ESI & EPF</h3>
+                        <p>Establishment ESI & EPF</p>
                     </div>
-                    
+
                     <div class="include-item" data-aos="fade-up" data-aos-delay="500">
                         <div class="include-icon">
-                            <i class="fas fa-check-circle"></i>
+                            <img src="assets/images/icons/list_icon.png" alt="">
                         </div>
-                        <h3>Bank Account Opening</h3>
+                        <p>Bank Account Opening</p>
                     </div>
                 </div>
             </section>
@@ -191,12 +191,36 @@
             <!-- Concerns Section -->
             <section id="concerns" class="section fade-in-up">
                 <h2>OPC Registration Concerns</h2>
-                <ul class="concerns-list">
-                    <li data-aos="fade-right" data-aos-delay="100">Only Indian citizens and non-resident Indians residing in India at least 120 days in the preceding financial year can be a member or nominee of an OPC.</li>
-                    <li data-aos="fade-right" data-aos-delay="200">Foreign individuals cannot set up an OPC.</li>
-                    <li data-aos="fade-right" data-aos-delay="300">An authorized capital of INR 1 lakh is required, but there is no mandatory requirement for paid-up capital.</li>
-                    <li data-aos="fade-right" data-aos-delay="400">The owner has full responsibility and cannot raise funds by inducting promoters into the business.</li>
-                </ul>
+                <div class="includes-grid">
+                    <div class="include-item" data-aos="fade-up" data-aos-delay="100">
+                        <div class="include-icon">
+                            <img src="assets/images/icons/list_icon.png" alt="">
+                        </div>
+                        <p>Only Indian citizens and non-resident Indians residing in India at least 120 days in the preceding financial year can be a member or nominee of an OPC.</p>
+                    </div>
+
+                    <div class="include-item" data-aos="fade-up" data-aos-delay="150">
+                        <div class="include-icon">
+                            <img src="assets/images/icons/list_icon.png" alt="">
+                        </div>
+                        <p>Foreign individuals cannot set up an OPC.</p>
+                    </div>
+
+                    <div class="include-item" data-aos="fade-up" data-aos-delay="200">
+                        <div class="include-icon">
+                            <img src="assets/images/icons/list_icon.png" alt="">
+                        </div>
+                        <p>An authorized capital of INR 1 lakh is required, but there is no mandatory requirement for paid-up capital.</p>
+                    </div>
+
+                    <div class="include-item" data-aos="fade-up" data-aos-delay="250">
+                        <div class="include-icon">
+                            <img src="assets/images/icons/list_icon.png" alt="">
+                        </div>
+                        <p>The owner has full responsibility and cannot raise funds by inducting promoters into the business.</p>
+                    </div>
+                </div>
+                
             </section>
 
             <!-- Documents Section -->
@@ -221,44 +245,44 @@
                 <h2>OPC Registration Online Process</h2>
                 <div class="steps-container">
                     <div class="step-item" data-aos="fade-up" data-aos-delay="100">
-                        <div class="step-number">1</div>
+                        <!-- <div class="step-number">1</div> -->
                         <div class="step-content">
-                            <h3>Choosing a OPC company name</h3>
+                            <h3>1. Choosing a OPC company name</h3>
                             <p>The OPC company name should be unique and already not to be registered with the MCA.</p>
                         </div>
                     </div>
-                    
+
                     <div class="step-item" data-aos="fade-up" data-aos-delay="150">
-                        <div class="step-number">2</div>
+                        <!-- <div class="step-number">2</div> -->
                         <div class="step-content">
-                            <h3>Spice Part A</h3>
+                            <h3>2. Spice Part A</h3>
                             <p>Check the name availability & Apply for name reservation and get name approval</p>
                         </div>
                     </div>
-                    
+
                     <div class="step-item" data-aos="fade-up" data-aos-delay="200">
-                        <div class="step-number">3</div>
+                        <!-- <div class="step-number">3</div> -->
                         <div class="step-content">
-                            <h3>Spice Part B</h3>
+                            <h3>3. Spice Part B</h3>
                             <p>Preparation of Form No. INC-32 which includes capital structure of the company, Registration of permanent address of the company. Form filling for obtaining DIN (Director Identification Number), Application for PAN and TAN</p>
                             <p>Draft document DIR-2 (Consent of Directors), NOC from Owner and Form No. INC-3 – Nominee Consent Form. Form No. INC-9 Declaration by Subscribers and First Directors for OPC company formation</p>
                             <p>Preparation of Form No. INC-35 includes application for GSTIN, EPFO & ESIC Profession tax Registration, Opening of bank account and Shops and Establishment Registration</p>
                             <p>Filing of Form No. INC-35 - E-AOA (e-Articles of Association) & Form No. INC-33 e-MOA (e-Memorandum of Association)</p>
                         </div>
                     </div>
-                    
+
                     <div class="step-item" data-aos="fade-up" data-aos-delay="250">
-                        <div class="step-number">4</div>
+                        <!-- <div class="step-number">4</div> -->
                         <div class="step-content">
-                            <h3>Filing & Approval</h3>
+                            <h3>4. Filing & Approval</h3>
                             <p>Filing the necessary incorporation forms with the MCA portal. Once the one person company registration process is complete, the OPC company will be issued a certificate of incorporation by the MCA. This certificate is proof that the OPC company is legally registered in India.</p>
                         </div>
                     </div>
-                    
+
                     <div class="step-item" data-aos="fade-up" data-aos-delay="300">
-                        <div class="step-number">5</div>
+                        <!-- <div class="step-number">5</div> -->
                         <div class="step-content">
-                            <h3>Start your OPC here!</h3>
+                            <h3>5. Start your OPC here!</h3>
                             <p>Create a business user for the first director and subscriber/nominee and associate the DSC in the MCA portal. Do you need of assistance to incorporate OPC connect with our team to go ahead!</p>
                             <p>If you are an individual entrepreneur who is looking to start a business, OPC registration may be a good option for you. OPCs offer several advantages that can make it easier for you to start and grow your business.</p>
                         </div>

@@ -5,15 +5,16 @@
 <link href="assets/css/services.css" rel="stylesheet">
 
 <section class="page-title">
+    <!-- <div class="page-title_big-title">About Us</div> -->
     <div class="page-title_bg-image" style="background-image:url(assets/images/background/3.jpg)"></div>
     <div class="page-title_shape-one" style="background-image:url(assets/images/background/page-title-1.png)"></div>
     <div class="page-title_shape-two" style="background-image:url(assets/images/background/page-title-2.png)"></div>
     <div class="auto-container">
         <h1>NBFC/Nidhi Company Registration</h1>
-        <ul class="bread-crumb clearfix">
+        <!-- <ul class="bread-crumb clearfix">
             <li><a href="index.php">Home</a></li>
-            <li>NBFC Registration</li>
-        </ul>
+            <li>Company Registration</li>
+        </ul> -->
     </div>
 </section>
 
@@ -59,30 +60,43 @@
             <section id="includes" class="section fade-in-up">
                 <h2>Includes</h2>
                 <div class="includes-grid">
-                    <div class="include-item" data-aos="fade-up" data-aos-delay="100">
-                        <div class="include-icon"><i class="fas fa-signature"></i></div>
-                        <p>Digital signature for three directors</p>
+                    <div class="company-type" data-aos="fade-up" data-aos-delay="100">
+                        <div class="include-icon">
+                            <i class="fas fa-signature"></i>
+                        </div>
+                        <h3>Digital signature for three directors</h3>
                     </div>
-                    <div class="include-item" data-aos="fade-up" data-aos-delay="150">
-                        <div class="include-icon"><i class="fas fa-id-card"></i></div>
-                        <p>DIN for three directors</p>
+                    <div class="company-type" data-aos="fade-up" data-aos-delay="100">
+                        <div class="include-icon">
+                            <i class="fas fa-id-card"></i>
+                        </div>
+                        <h3>DIN for three directors</h3>
                     </div>
-                    <div class="include-item" data-aos="fade-up" data-aos-delay="200">
-                        <div class="include-icon"><i class="fas fa-search"></i></div>
-                        <p>Name search and approval</p>
+                    <div class="company-type" data-aos="fade-up" data-aos-delay="100">
+                        <div class="include-icon">
+                            <i class="fas fa-search"></i>
+                        </div>
+                        <h3>Name search and approval</h3>
                     </div>
-                    <div class="include-item" data-aos="fade-up" data-aos-delay="250">
-                        <div class="include-icon"><i class="fas fa-file-invoice-dollar"></i></div>
-                        <p>ROC registration fees</p>
+                    <div class="company-type" data-aos="fade-up" data-aos-delay="100">
+                        <div class="include-icon">
+                            <i class="fas fa-file-invoice-dollar"></i>
+                        </div>
+                        <h3>ROC registration fees</h3>
                     </div>
-                    <div class="include-item" data-aos="fade-up" data-aos-delay="300">
-                        <div class="include-icon"><i class="fas fa-certificate"></i></div>
-                        <p>Certificate of Incorporation, MOA and AOA</p>
+                    <div class="company-type" data-aos="fade-up" data-aos-delay="100">
+                        <div class="include-icon">
+                            <i class="fas fa-certificate"></i>
+                        </div>
+                        <h3>Certificate of Incorporation, MOA and AOA</h3>
                     </div>
-                    <div class="include-item" data-aos="fade-up" data-aos-delay="350">
-                        <div class="include-icon"><i class="fas fa-credit-card"></i></div>
-                        <p>Company PAN Card</p>
+                    <div class="company-type" data-aos="fade-up" data-aos-delay="100">
+                        <div class="include-icon">
+                            <i class="fas fa-credit-card"></i>
+                        </div>
+                        <h3>Company PAN Card</h3>
                     </div>
+                    
                 </div>
             </section>
 
@@ -90,11 +104,36 @@
             <section id="key-features" class="section fade-in-up">
                 <h2>Key Features of Nidhi Companies</h2>
                 <ul class="features-list">
-                    <li data-aos="fade-right" data-aos-delay="100">They are formed with the object of promoting the habit of thrift and savings among their members.</li>
-                    <li data-aos="fade-right" data-aos-delay="150">They can accept deposits from their members up to a maximum of ₹1 lakh per member.</li>
-                    <li data-aos="fade-right" data-aos-delay="200">They can lend money to their members for a variety of purposes, such as education, marriage, and housing.</li>
-                    <li data-aos="fade-right" data-aos-delay="250">They are regulated by the Ministry of Corporate Affairs (MCA).</li>
-                    <li data-aos="fade-right" data-aos-delay="300">They are required to comply with a number of rules and regulations, such as the Nidhi Rules, 2014.</li>
+                    <li data-aos="fade-right" data-aos-delay="100">
+                        <div class="include-icon">
+                            <img src="assets/images/icons/list_icon.png" alt="">
+                        </div>
+                        They are formed with the object of promoting the habit of thrift and savings among their members.
+                    </li>
+                    <li data-aos="fade-right" data-aos-delay="150">
+                        <div class="include-icon">
+                            <img src="assets/images/icons/list_icon.png" alt="">
+                        </div>
+                        They can accept deposits from their members up to a maximum of ₹1 lakh per member.
+                    </li>
+                    <li data-aos="fade-right" data-aos-delay="200">
+                        <div class="include-icon">
+                            <img src="assets/images/icons/list_icon.png" alt="">
+                        </div>
+                        They can lend money to their members for a variety of purposes, such as education, marriage, and housing.
+                    </li>
+                    <li data-aos="fade-right" data-aos-delay="250">
+                        <div class="include-icon">
+                            <img src="assets/images/icons/list_icon.png" alt="">
+                        </div>
+                        They are regulated by the Ministry of Corporate Affairs (MCA).
+                    </li>
+                    <li data-aos="fade-right" data-aos-delay="300">
+                        <div class="include-icon">
+                            <img src="assets/images/icons/list_icon.png" alt="">
+                        </div>
+                        They are required to comply with a number of rules and regulations, such as the Nidhi Rules, 2014.
+                    </li>
                 </ul>
             </section>
 
@@ -102,7 +141,7 @@
             <section id="benefits" class="section fade-in-up">
                 <h2>Benefits</h2>
                 <p>Here are some of the benefits of Nidhi company:</p>
-                
+
                 <div class="benefits-grid">
                     <div class="benefit-item" data-aos="fade-up" data-aos-delay="100">
                         <div class="benefit-icon"><i class="fas fa-shield-alt"></i></div>
@@ -143,52 +182,52 @@
             <!-- Registration Process Section -->
             <section id="registration-process" class="section fade-in-up">
                 <h2>Nidhi Company Incorporation Process</h2>
-                
+
                 <div class="process-steps">
                     <div class="step" data-aos="fade-up" data-aos-delay="100">
-                        <div class="step-number">1</div>
+                        <!-- <div class="step-number">1</div> -->
                         <div class="step-content">
-                            <h3>Apply for DIN and DSC for the directors</h3>
+                            <h3>1. Apply for DIN and DSC for the directors</h3>
                             <p>A DIN (Director Identification Number) is a unique identification number that is required for all directors of a company in India. A DSC (Digital Signature Certificate) is a secure electronic signature that is used for signing digital documents.</p>
                         </div>
                     </div>
-                    
+
                     <div class="step" data-aos="fade-up" data-aos-delay="150">
-                        <div class="step-number">2</div>
+                        <!-- <div class="step-number">2</div> -->
                         <div class="step-content">
-                            <h3>Search and reserve a name for your Nidhi Company</h3>
+                            <h3>2. Search and reserve a name for your Nidhi Company</h3>
                             <p>The name of your nidhi company must be unique and must not be identical to the name of any other existing company. You can search for a name on the website of the Ministry of Corporate Affairs (MCA).</p>
                         </div>
                     </div>
-                    
+
                     <div class="step" data-aos="fade-up" data-aos-delay="200">
-                        <div class="step-number">3</div>
+                        <!-- <div class="step-number">3</div> -->
                         <div class="step-content">
-                            <h3>Drafting MoA & AoA</h3>
+                            <h3>3. Drafting MoA & AoA</h3>
                             <p>Drafting of Memorandum of Association (MoA) and Articles of Association (AoA). The MoA and AoA are the governing documents of your nidhi company. They set out the objectives, powers, and responsibilities of the company.</p>
                         </div>
                     </div>
-                    
+
                     <div class="step" data-aos="fade-up" data-aos-delay="250">
-                        <div class="step-number">4</div>
+                        <!-- <div class="step-number">4</div> -->
                         <div class="step-content">
-                            <h3>Filing of Forms & Fee</h3>
+                            <h3>4. Filing of Forms & Fee</h3>
                             <p>File the SPICe form with the ROC. The SPICe form is a simplified form that can be used to register a company with the ROC. You can file the SPICe form online or offline.</p>
                         </div>
                     </div>
-                    
+
                     <div class="step" data-aos="fade-up" data-aos-delay="300">
-                        <div class="step-number">5</div>
+                        <!-- <div class="step-number">5</div> -->
                         <div class="step-content">
-                            <h3>Approval & Commencement</h3>
+                            <h3>5. Approval & Commencement</h3>
                             <p>Obtain the Certificate of Incorporation (CoI). The CI is the official document that confirms that your nidhi company has been registered with the ROC. A PAN card for the nidhi company license will be allotted.</p>
                         </div>
                     </div>
-                    
+
                     <div class="step" data-aos="fade-up" data-aos-delay="350">
-                        <div class="step-number">6</div>
+                        <!-- <div class="step-number">6</div> -->
                         <div class="step-content">
-                            <h3>Start your NBFC here!</h3>
+                            <h3>6. Start your NBFC here!</h3>
                             <p>Overall, Nidhi companies can be a good option for individuals who are looking for a safe and secure place to park their savings and borrow money at competitive interest rates.</p>
                         </div>
                     </div>

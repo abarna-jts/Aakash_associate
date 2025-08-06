@@ -5,15 +5,16 @@
 <link href="assets/css/services.css" rel="stylesheet">
 
 <section class="page-title">
+    <!-- <div class="page-title_big-title">About Us</div> -->
     <div class="page-title_bg-image" style="background-image:url(assets/images/background/3.jpg)"></div>
     <div class="page-title_shape-one" style="background-image:url(assets/images/background/page-title-1.png)"></div>
     <div class="page-title_shape-two" style="background-image:url(assets/images/background/page-title-2.png)"></div>
     <div class="auto-container">
         <h1>Business Loans</h1>
-        <ul class="bread-crumb clearfix">
+        <!-- <ul class="bread-crumb clearfix">
             <li><a href="index.php">Home</a></li>
-            <li>Business Financing</li>
-        </ul>
+            <li>Company Registration</li>
+        </ul> -->
     </div>
 </section>
 
@@ -164,33 +165,33 @@
                 
                 <div class="process-steps">
                     <div class="process-step" data-aos="fade-up" data-aos-delay="100">
-                        <div class="step-number">1</div>
+                        <!-- <div class="step-number">1</div> -->
                         <div class="step-content">
-                            <h3>Approach</h3>
+                            <h3>1. Approach</h3>
                             <p>Contact us when you need capital to take your established business to the next level.</p>
                         </div>
                     </div>
                     
                     <div class="process-step" data-aos="fade-up" data-aos-delay="150">
-                        <div class="step-number">2</div>
+                        <!-- <div class="step-number">2</div> -->
                         <div class="step-content">
-                            <h3>Analyze</h3>
+                            <h3>2. Analyze</h3>
                             <p>Our experts analyze your financial needs and requirements.</p>
                         </div>
                     </div>
                     
                     <div class="process-step" data-aos="fade-up" data-aos-delay="200">
-                        <div class="step-number">3</div>
+                        <!-- <div class="step-number">3</div> -->
                         <div class="step-content">
-                            <h3>Apply</h3>
+                            <h3>3. Apply</h3>
                             <p>We help you find and apply with the most suitable financial institution.</p>
                         </div>
                     </div>
                     
                     <div class="process-step" data-aos="fade-up" data-aos-delay="250">
-                        <div class="step-number">4</div>
+                        <!-- <div class="step-number">4</div> -->
                         <div class="step-content">
-                            <h3>Why Choose Us</h3>
+                            <h3>4. Why Choose Us</h3>
                             <p>With nearly a decade of experience, we understand business needs from formation to financing, offering complete support under our motto "Origin of Entrepreneurship".</p>
                         </div>
                     </div>

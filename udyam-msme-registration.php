@@ -25,57 +25,150 @@
                 To register for Udyam, businesses need to provide some basic information about their company, such as their name, address, contact details, and the nature of their business. They also need to upload a copy of their PAN card and Aadhaar card. The registration process is completed within a few minutes and businesses are issued a unique Udyam registration number.
             </p>
         </div>
+    </div>
+    <div class="container-fluid">
+        <section class="offer-one style-two">
+            <!-- <div class="offer-one_color"></div> -->
+            <!-- <div class="offer-one_bg-color" data-parallax='{"y" : 120}'></div> -->
+            <div class="auto-container">
+                <div class="row clearfix">
 
-        <!-- Benefits Section -->
-        <div class="benefits-section fade-in">
-            <h2 class="section-title">Benefits of MSME Registration</h2>
-            <div class="benefits-grid">
-                <div class="benefit-card">
-                    <div class="benefit-icon">
-                        <i class="fas fa-hand-holding-usd"></i>
+                    <!-- Image Column -->
+                    <div class="offer-one_image-column col-lg-6 col-md-12 col-sm-12">
+                        <div class="offer-one_image-outer">
+                            <div class="offer-one_images_outer">
+                                <!-- Image -->
+                                <div class="offer-one_image active">
+                                    <img src="assets/images/resource/offer-1.jpg" alt="" />
+                                </div>
+                                <!-- Image -->
+                                <div class="offer-one_image two">
+                                    <img src="assets/images/resource/offer-2.jpg" alt="" />
+                                </div>
+                                <!-- Image -->
+                                <div class="offer-one_image three">
+                                    <img src="assets/images/resource/offer-3.jpg" alt="" />
+                                </div>
+                                <!-- Image -->
+                                <div class="offer-one_image four">
+                                    <img src="assets/images/resource/offer-4.jpg" alt="" />
+                                </div>
+                            </div>
+                        </div>
                     </div>
-                    <h3 class="benefit-title">Access to Government Schemes</h3>
-                    <p class="benefit-description">Udyam registration is a prerequisite for availing many government schemes and programs for MSMEs, such as the Credit Guarantee Scheme, public procurement policy, and additional edge in government tenders.</p>
-                </div>
-                <div class="benefit-card">
-                    <div class="benefit-icon">
-                        <i class="fas fa-university"></i>
+
+                    <!-- Content Column -->
+                    <div class="offer-one_content-column col-lg-6 col-md-12 col-sm-12">
+                        <div class="offer-one_content-outer">
+                            <!-- Sec Title -->
+                            <div class="sec-title title-anim">
+                                <!-- <div class="sec-title_title">
+                                    what can we offer
+                                    <div class="sec-title_dots">
+                                        <span></span>
+                                        <span></span>
+                                        <span></span>
+                                    </div>
+                                </div> -->
+                                <h2 class="sec-title_heading">Benefits of MSME Registration</h2>
+                            </div>
+                            <div class="offer-one_titles">
+                                <!-- One -->
+                                <div class="offer-one_title active">
+                                    <div class="benefit_class d-flex align-items-center">
+                                        <div class="benefit-icon">
+                                            <i class="fas fa-hand-holding-usd"></i>
+                                        </div>
+                                        <h3 class="offer-one_heading"><a href="service-detail.html">Access to government schemes and programs</a></h3>
+                                    </div>
+                                    <p>Udyam registration is a prerequisite for availing many government schemes and programs for MSMEs, such as the
+                                        Credit Guarantee Scheme, public procurement policy, and additional edge in government tenders.</p>
+                                    <a class="offer-one_arrow" href="service-detail.html">
+                                        <img src="assets/images/icons/offer_arrow.svg" alt="" />
+                                    </a>
+                                </div>
+                                <!-- Two -->
+                                <div class="offer-one_title">
+                                    <div class="benefit_class d-flex align-items-center">
+                                        <div class="benefit-icon">
+                                            <i class="fas fa-university"></i>
+                                        </div>
+                                        <h3 class="offer-one_heading"><a href="service-detail.html">Easier access to finance</a></h3>
+                                    </div>
+                                    <p>Banks and financial institutions are more likely to lend to businesses that are registered with Udyam</p>
+                                    <a class="offer-one_arrow" href="service-detail.html">
+                                        <img src="assets/images/icons/offer_arrow.svg" alt="" />
+                                    </a>
+                                </div>
+                                <!-- Three -->
+                                <div class="offer-one_title">
+                                    <div class="benefit_class d-flex align-items-center">
+                                        <div class="benefit-icon">
+                                            <i class="fas fa-certificate"></i>
+                                        </div>
+                                        <h3 class="offer-one_heading"><a href="service-detail.html">Increased credibility</a></h3>
+                                    </div>
+                                    <p>Udyam registration gives businesses a more credible and professional image.</p>
+                                    <a class="offer-one_arrow" href="service-detail.html">
+                                        <img src="assets/images/icons/offer_arrow.svg" alt="" />
+                                    </a>
+                                </div>
+                                <!-- Four -->
+                                <div class="offer-one_title">
+                                    <div class="benefit_class d-flex align-items-center">
+                                        <div class="benefit-icon">
+                                            <i class="fas fa-balance-scale"></i>
+                                        </div>
+                                        <h3 class="offer-one_heading"><a href="service-detail.html">Compliance with government regulations</a></h3>
+                                    </div>
+                                    <p>Udyam registration is a requirement for compliance with certain government regulations, such as the
+                                        Factories Act and the Shops and Establishments Act.</p>
+                                    <a class="offer-one_arrow" href="service-detail.html">
+                                        <img src="assets/images/icons/offer_arrow.svg" alt="" />
+                                    </a>
+                                </div>
+                                <!-- Five -->
+                                <div class="offer-one_title">
+                                    <div class="benefit_class d-flex align-items-center">
+                                        <div class="benefit-icon">
+                                            <i class="fas fa-percentage"></i>
+                                        </div>
+                                        <h3 class="offer-one_heading"><a href="service-detail.html">Tax benefits</a></h3>
+                                    </div>
+                                    <p>MSMEs that are registered with the government may be eligible for certain tax benefits, such as a lower rate of income tax.</p>
+                                    <a class="offer-one_arrow" href="service-detail.html">
+                                        <img src="assets/images/icons/offer_arrow.svg" alt="" />
+                                    </a>
+                                </div>
+                                <!-- Six -->
+                                <div class="offer-one_title">
+                                    <div class="benefit_class d-flex align-items-center">
+                                        <div class="benefit-icon">
+                                            <i class="fas fa-globe"></i>
+                                        </div>
+                                        <h3 class="offer-one_heading"><a href="service-detail.html">Export promotion</a></h3>
+                                    </div>
+
+                                    <p>The government offers a number of export promotion schemes for MSMEs, such as the Market Access Initiative and the Export
+                                        Credit Guarantee Scheme. These schemes can help MSMEs to expand their exports and reach new markets.</p>
+                                    <a class="offer-one_arrow" href="service-detail.html">
+                                        <img src="assets/images/icons/offer_arrow.svg" alt="" />
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
                     </div>
-                    <h3 class="benefit-title">Easier Access to Finance</h3>
-                    <p class="benefit-description">Banks and financial institutions are more likely to lend to businesses that are registered with Udyam.</p>
-                </div>
-                <div class="benefit-card">
-                    <div class="benefit-icon">
-                        <i class="fas fa-certificate"></i>
-                    </div>
-                    <h3 class="benefit-title">Increased Credibility</h3>
-                    <p class="benefit-description">Udyam registration gives businesses a more credible and professional image.</p>
-                </div>
-                <div class="benefit-card">
-                    <div class="benefit-icon">
-                        <i class="fas fa-balance-scale"></i>
-                    </div>
-                    <h3 class="benefit-title">Compliance with Regulations</h3>
-                    <p class="benefit-description">Udyam registration is a requirement for compliance with certain government regulations, such as the Factories Act and the Shops and Establishments Act.</p>
-                </div>
-                <div class="benefit-card">
-                    <div class="benefit-icon">
-                        <i class="fas fa-percentage"></i>
-                    </div>
-                    <h3 class="benefit-title">Tax Benefits</h3>
-                    <p class="benefit-description">MSMEs that are registered with the government may be eligible for certain tax benefits, such as a lower rate of income tax.</p>
-                </div>
-                <div class="benefit-card">
-                    <div class="benefit-icon">
-                        <i class="fas fa-globe"></i>
-                    </div>
-                    <h3 class="benefit-title">Export Promotion</h3>
-                    <p class="benefit-description">The government offers a number of export promotion schemes for MSMEs, such as the Market Access Initiative and the Export Credit Guarantee Scheme.</p>
+
                 </div>
             </div>
-        </div>
+        </section>
 
-        <!-- Steps Section -->
+    </div>
+    <!-- Benefits Section -->
+
+
+    <!-- Steps Section -->
+    <div class="container">
         <div class="steps-section fade-in">
             <h2 class="section-title">MSME/Udyam Registration Online Process</h2>
             <div class="steps-container">
@@ -111,6 +204,8 @@
             </ul>
         </div>
     </div>
+
+</div>
 </div>
 
 <script>

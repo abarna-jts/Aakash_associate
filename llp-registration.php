@@ -5,15 +5,16 @@
 <link href="assets/css/services.css" rel="stylesheet">
 
 <section class="page-title">
+    <!-- <div class="page-title_big-title">About Us</div> -->
     <div class="page-title_bg-image" style="background-image:url(assets/images/background/3.jpg)"></div>
     <div class="page-title_shape-one" style="background-image:url(assets/images/background/page-title-1.png)"></div>
     <div class="page-title_shape-two" style="background-image:url(assets/images/background/page-title-2.png)"></div>
     <div class="auto-container">
-        <h1>LLP Registration</h1>
-        <ul class="bread-crumb clearfix">
+        <h1>Limited Liability Partnership</h1>
+        <!-- <ul class="bread-crumb clearfix">
             <li><a href="index.php">Home</a></li>
-            <li>LLP Registration</li>
-        </ul>
+            <li>Company Registration</li>
+        </ul> -->
     </div>
 </section>
 
@@ -67,24 +68,45 @@
                 <h2>LLP registration includes</h2>
                 <div class="company-types">
                     <div class="company-type" data-aos="fade-up" data-aos-delay="100">
+                        <div class="include-icon">
+                            <img src="assets/images/icons/list_icon.png" alt="">
+                        </div>
                         <h3>Name Approval</h3>
                     </div>
                     <div class="company-type" data-aos="fade-up" data-aos-delay="150">
+                        <div class="include-icon">
+                            <img src="assets/images/icons/list_icon.png" alt="">
+                        </div>
                         <h3>Digital Signature for two designated partners</h3>
                     </div>
                     <div class="company-type" data-aos="fade-up" data-aos-delay="200">
+                        <div class="include-icon">
+                            <img src="assets/images/icons/list_icon.png" alt="">
+                        </div>
                         <h3>DIN/DPIN for two partners</h3>
                     </div>
                     <div class="company-type" data-aos="fade-up" data-aos-delay="250">
+                        <div class="include-icon">
+                            <img src="assets/images/icons/list_icon.png" alt="">
+                        </div>
                         <h3>Certificate of Incorporation</h3>
                     </div>
                     <div class="company-type" data-aos="fade-up" data-aos-delay="300">
+                        <div class="include-icon">
+                            <img src="assets/images/icons/list_icon.png" alt="">
+                        </div>
                         <h3>LLP Agreement</h3>
                     </div>
                     <div class="company-type" data-aos="fade-up" data-aos-delay="350">
+                        <div class="include-icon">
+                            <img src="assets/images/icons/list_icon.png" alt="">
+                        </div>
                         <h3>PAN and TAN for LLP</h3>
                     </div>
                     <div class="company-type" data-aos="fade-up" data-aos-delay="400">
+                        <div class="include-icon">
+                            <img src="assets/images/icons/list_icon.png" alt="">
+                        </div>
                         <h3>Bank Account Opening</h3>
                     </div>
                 </div>
@@ -149,44 +171,64 @@
                 <h2>LLP company registration procedure</h2>
                 <div class="steps-container">
                     <div class="step" data-aos="fade-left" data-aos-delay="100">
-                        <div class="step-number">1</div>
                         <div class="step-content">
+                            <div class="include-icon">
+                                <img src="assets/images/icons/list_icon.png" alt="">
+                            </div>
                             <p>File Form RUN LLP to check name availability and apply for name reservation.</p>
                         </div>
                     </div>
                     <div class="step" data-aos="fade-left" data-aos-delay="150">
-                        <div class="step-number">2</div>
+                        <!-- <div class="step-number">2</div> -->
                         <div class="step-content">
+                            <div class="include-icon">
+                                <img src="assets/images/icons/list_icon.png" alt="">
+                            </div>
                             <p>File Form FiLLiP to register the permanent address of the company and obtain DIN (Director Identification Number).</p>
                         </div>
                     </div>
                     <div class="step" data-aos="fade-left" data-aos-delay="200">
-                        <div class="step-number">3</div>
+                        <!-- <div class="step-number">3</div> -->
                         <div class="step-content">
+                            <div class="include-icon">
+                                <img src="assets/images/icons/list_icon.png" alt="">
+                            </div>
                             <p>Apply for PAN and TAN.</p>
                         </div>
                     </div>
                     <div class="step" data-aos="fade-left" data-aos-delay="250">
-                        <div class="step-number">4</div>
+                        <!-- <div class="step-number">4</div> -->
                         <div class="step-content">
+                            <div class="include-icon">
+                                <img src="assets/images/icons/list_icon.png" alt="">
+                            </div>
                             <p>Prepare consent from designated partners and subscriber sheet.</p>
                         </div>
                     </div>
                     <div class="step" data-aos="fade-left" data-aos-delay="300">
-                        <div class="step-number">5</div>
+                        <!-- <div class="step-number">5</div> -->
                         <div class="step-content">
+                            <div class="include-icon">
+                                <img src="assets/images/icons/list_icon.png" alt="">
+                            </div>
                             <p>File LLP Form 9, which is the consent by designated partners.</p>
                         </div>
                     </div>
                     <div class="step" data-aos="fade-left" data-aos-delay="350">
-                        <div class="step-number">6</div>
+                        <!-- <div class="step-number">6</div> -->
                         <div class="step-content">
+                            <div class="include-icon">
+                                <img src="assets/images/icons/list_icon.png" alt="">
+                            </div>
                             <p>File LLP Form No. 3, which is the information with regard to the Limited Liability Partnership Agreement</p>
                         </div>
                     </div>
                     <div class="step" data-aos="fade-left" data-aos-delay="400">
-                        <div class="step-number">7</div>
+                        <!-- <div class="step-number">7</div> -->
                         <div class="step-content">
+                            <div class="include-icon">
+                                <img src="assets/images/icons/list_icon.png" alt="">
+                            </div>
                             <p>The LLP agreement is a document that sets out the rights and responsibilities of the partners in the LLP. The LLP agreement must be filed with the Registrar of Companies (ROC) when the LLP is registered.</p>
                         </div>
                     </div>

@@ -5,15 +5,16 @@
 <link href="assets/css/services.css" rel="stylesheet">
 
 <section class="page-title">
+    <!-- <div class="page-title_big-title">About Us</div> -->
     <div class="page-title_bg-image" style="background-image:url(assets/images/background/3.jpg)"></div>
     <div class="page-title_shape-one" style="background-image:url(assets/images/background/page-title-1.png)"></div>
     <div class="page-title_shape-two" style="background-image:url(assets/images/background/page-title-2.png)"></div>
     <div class="auto-container">
         <h1>Private Limited Company Registration</h1>
-        <ul class="bread-crumb clearfix">
+        <!-- <ul class="bread-crumb clearfix">
             <li><a href="index.php">Home</a></li>
-            <li>Private Limited Registration</li>
-        </ul>
+            <li>Company Registration</li>
+        </ul> -->
     </div>
 </section>
 
@@ -67,24 +68,45 @@
                 <h2>Private Company Registration Includes</h2>
                 <div class="company-types">
                     <div class="company-type" data-aos="fade-up" data-aos-delay="100">
+                        <div class="include-icon">
+                            <img src="assets/images/icons/list_icon.png" alt="">
+                        </div>
                         <h3>Digital signature for two directors</h3>
                     </div>
                     <div class="company-type" data-aos="fade-up" data-aos-delay="150">
+                        <div class="include-icon">
+                            <img src="assets/images/icons/list_icon.png" alt="">
+                        </div>
                         <h3>DIN for two directors</h3>
                     </div>
                     <div class="company-type" data-aos="fade-up" data-aos-delay="200">
+                        <div class="include-icon">
+                            <img src="assets/images/icons/list_icon.png" alt="">
+                        </div>
                         <h3>Certificate of incorporation</h3>
                     </div>
                     <div class="company-type" data-aos="fade-up" data-aos-delay="250">
+                        <div class="include-icon">
+                            <img src="assets/images/icons/list_icon.png" alt="">
+                        </div>
                         <h3>Memorandum and articles of association</h3>
                     </div>
                     <div class="company-type" data-aos="fade-up" data-aos-delay="300">
+                        <div class="include-icon">
+                            <img src="assets/images/icons/list_icon.png" alt="">
+                        </div>
                         <h3>Company e-PAN, TAN</h3>
                     </div>
                     <div class="company-type" data-aos="fade-up" data-aos-delay="350">
+                        <div class="include-icon">
+                            <img src="assets/images/icons/list_icon.png" alt="">
+                        </div>
                         <h3>GST registration</h3>
                     </div>
                     <div class="company-type" data-aos="fade-up" data-aos-delay="400">
+                        <div class="include-icon">
+                            <img src="assets/images/icons/list_icon.png" alt="">
+                        </div>
                         <h3>Establishment ESI & EPF</h3>
                     </div>
                 </div>
@@ -148,39 +170,65 @@
                 <h2>Private Limited Company registration online process</h2>
                 <div class="steps-container">
                     <div class="step-item" data-aos="fade-left" data-aos-delay="100">
-                        <div class="step-number">1</div>
+                        <!-- <div class="step-number">1</div> -->
                         <div class="step-content">
-                            <h3>Choosing a Private company name</h3>
+                            <div class="step_heading">
+                                <div class="include-icon">
+                                    <img src="assets/images/icons/list_icon.png" alt="">
+                                </div>
+                                <h3>Choosing a Private company name</h3>
+                            </div>
                             <p>The company name must be unique and not already registered with the MCA.</p>
                         </div>
                     </div>
                     <div class="step-item" data-aos="fade-left" data-aos-delay="150">
-                        <div class="step-number">2</div>
+                        <!-- <div class="step-number">2</div> -->
                         <div class="step-content">
-                            <h3>Spice Part A</h3>
+                            <div class="step_heading">
+                                <div class="include-icon">
+                                    <img src="assets/images/icons/list_icon.png" alt="">
+                                </div>
+                                <h3>Spice Part A</h3>
+                            </div>
                             <p>Check the availability of the company name. Apply for name reservation and get name approval.</p>
                         </div>
                     </div>
                     <div class="step-item" data-aos="fade-left" data-aos-delay="200">
-                        <div class="step-number">3</div>
+                        <!-- <div class="step-number">3</div> -->
                         <div class="step-content">
-                            <h3>Spice Part B</h3>
+                            <div class="step_heading">
+                                <div class="include-icon">
+                                    <img src="assets/images/icons/list_icon.png" alt="">
+                                </div>
+                                <h3>Spice Part B</h3>
+                            </div>
                             <p>Providing the company's address: The company must have a registered office address in India. Fill out Form No. INC-32, which includes the capital structure of the company and the registration of the company's permanent address.</p>
                             <p>Appointing directors and shareholders: The company must have at least two directors and two shareholders.</p>
                             <p>Apply for a DIN (Director Identification Number) for each director. Prepare DIR-2 (Consent of Directors) and NOC from the owner of the registered office.</p>
                         </div>
                     </div>
                     <div class="step-item" data-aos="fade-left" data-aos-delay="250">
-                        <div class="step-number">4</div>
+                        <!-- <div class="step-number">4</div> -->
                         <div class="step-content">
+                            <div class="step_heading">
+                                <div class="include-icon">
+                                    <img src="assets/images/icons/list_icon.png" alt="">
+                                </div>
                             <h3>Filing & Approval</h3>
+                            </div>
                             <p>Filing the incorporation documents with the MCA. Once the private limited registration process is complete, the company will be issued a certificate of incorporation by the MCA. This certificate is proof that the company is legally registered in India.</p>
                         </div>
                     </div>
                     <div class="step-item" data-aos="fade-left" data-aos-delay="300">
-                        <div class="step-number">5</div>
+                        <!-- <div class="step-number">5</div> -->
                         <div class="step-content">
+                            <div class="step_heading">
+                                <div class="include-icon">
+                                    <img src="assets/images/icons/list_icon.png" alt="">
+                                </div>
                             <h3>Start you Pvt. Ltd., here!</h3>
+                            </div>
+                            
                             <p>Create a business user for the first directors and subscribers in the MCA portal and associate the DSC. Keep in touch with our expert team for your entrepreneurial journey!</p>
                         </div>
                     </div>

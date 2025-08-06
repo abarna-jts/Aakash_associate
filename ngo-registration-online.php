@@ -5,15 +5,16 @@
 <link href="assets/css/services.css" rel="stylesheet">
 
 <section class="page-title">
+    <!-- <div class="page-title_big-title">About Us</div> -->
     <div class="page-title_bg-image" style="background-image:url(assets/images/background/3.jpg)"></div>
     <div class="page-title_shape-one" style="background-image:url(assets/images/background/page-title-1.png)"></div>
     <div class="page-title_shape-two" style="background-image:url(assets/images/background/page-title-2.png)"></div>
     <div class="auto-container">
         <h1>NGO/Section 8 Company Registration</h1>
-        <ul class="bread-crumb clearfix">
+        <!-- <ul class="bread-crumb clearfix">
             <li><a href="index.php">Home</a></li>
-            <li>NGO Registration</li>
-        </ul>
+            <li>Company Registration</li>
+        </ul> -->
     </div>
 </section>
 
@@ -56,11 +57,23 @@
                 <h2>An Overview of NGO/Section 8 Company</h2>
                 <p>A Section 8 company is a non-profit company registered under Section 8 of the Companies Act, 2013. It is a type of company that is formed to promote charitable or non-profit objectives. Section 8 companies are not allowed to distribute profits to their members or shareholders. Instead, all profits must be used to further the company's objectives.</p>
                 <p>These companies can be formed for promoting:</p>
-                <ul>
-                    <li>Arts, commerce, science, research, education</li>
+                <ul class="companies_ul">
+                    <div class="sec-title_dots companies_dots d-flex align-items-center">
+                        <span></span>
+                        <li>Arts, commerce, science, research, education</li>
+                    </div>
+                    <div class="sec-title_dots companies_dots d-flex align-items-center">
+                        <span></span>
                     <li>Sports, charity, social welfare, religion</li>
+                    </div>
+                    <div class="sec-title_dots companies_dots d-flex align-items-center">
+                        <span></span>
                     <li>Environmental protection</li>
+                    </div>
+                    <div class="sec-title_dots companies_dots d-flex align-items-center">
+                        <span></span>
                     <li>Any other object which is not prohibited by law</li>
+                    </div>  
                 </ul>
             </section>
 

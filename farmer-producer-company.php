@@ -5,15 +5,16 @@
 <link href="assets/css/services.css" rel="stylesheet">
 
 <section class="page-title">
+    <!-- <div class="page-title_big-title">About Us</div> -->
     <div class="page-title_bg-image" style="background-image:url(assets/images/background/3.jpg)"></div>
     <div class="page-title_shape-one" style="background-image:url(assets/images/background/page-title-1.png)"></div>
     <div class="page-title_shape-two" style="background-image:url(assets/images/background/page-title-2.png)"></div>
     <div class="auto-container">
         <h1>Farmer Producer Company</h1>
-        <ul class="bread-crumb clearfix">
+        <!-- <ul class="bread-crumb clearfix">
             <li><a href="index.php">Home</a></li>
-            <li>Farmer Producer Company</li>
-        </ul>
+            <li>Company Registration</li>
+        </ul> -->
     </div>
 </section>
 
@@ -62,10 +63,30 @@
             <section id="objectives" class="section fade-in-up">
                 <h2>The main objectives of Producer Company</h2>
                 <ul class="objectives-list">
-                    <li>Improve the income and livelihood of farmers by aggregating their produce and marketing it collectively.</li>
-                    <li>Provide farmers with access to inputs, credit, and other services.</li>
-                    <li>Promote value addition to agricultural produce.</li>
-                    <li>Improve the bargaining power of farmers in the market.</li>
+                    <li>
+                        <div class="include-icon">
+                            <img src="assets/images/icons/list_icon.png" alt="">
+                        </div>
+                        Improve the income and livelihood of farmers by aggregating their produce and marketing it collectively.
+                    </li>
+                    <li> 
+                        <div class="include-icon">
+                            <img src="assets/images/icons/list_icon.png" alt="">
+                        </div>
+                        Provide farmers with access to inputs, credit, and other services.
+                    </li>
+                    <li> 
+                        <div class="include-icon">
+                            <img src="assets/images/icons/list_icon.png" alt="">
+                        </div>
+                        Promote value addition to agricultural produce.
+                    </li>
+                    <li> 
+                        <div class="include-icon">
+                            <img src="assets/images/icons/list_icon.png" alt="">
+                        </div>
+                        Improve the bargaining power of farmers in the market.
+                    </li>
                 </ul>
             </section>
 

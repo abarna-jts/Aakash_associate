@@ -207,7 +207,7 @@
 
         // Scroll spy functionality
         function updateActiveSection() {
-            if (scrollSpyLocked) return; // Skip if locked
+            
 
             const scrollPos = window.scrollY + 150;
 

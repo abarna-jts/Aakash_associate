@@ -5,15 +5,16 @@
 <link href="assets/css/services.css" rel="stylesheet">
 
 <section class="page-title">
+    <!-- <div class="page-title_big-title">About Us</div> -->
     <div class="page-title_bg-image" style="background-image:url(assets/images/background/3.jpg)"></div>
     <div class="page-title_shape-one" style="background-image:url(assets/images/background/page-title-1.png)"></div>
     <div class="page-title_shape-two" style="background-image:url(assets/images/background/page-title-2.png)"></div>
     <div class="auto-container">
-        <h1>Partnership Firm Registration</h1>  <!-- Changed title -->
-        <ul class="bread-crumb clearfix">
+        <h1>Partnership Firm Registration</h1>
+        <!-- <ul class="bread-crumb clearfix">
             <li><a href="index.php">Home</a></li>
-            <li>Partnership Firm</li>  <!-- Changed breadcrumb -->
-        </ul>
+            <li>Company Registration</li>
+        </ul> -->
     </div>
 </section>
 
@@ -92,11 +93,36 @@
             <section id="essential-elements" class="section fade-in-up">
                 <h2>Essential elements of a partnership firm:</h2>
                 <ul class="elements-list">
-                    <li data-aos="fade-right" data-aos-delay="100">Minimum of two or more persons as partners.</li>
-                    <li data-aos="fade-right" data-aos-delay="150">The persons must agree to share the profits of a business.</li>
-                    <li data-aos="fade-right" data-aos-delay="200">Partnership firm business will be carried on by any or all of them acting for all.</li>
-                    <li data-aos="fade-right" data-aos-delay="250">Firm must do a lawful business.</li>
-                    <li data-aos="fade-right" data-aos-delay="300">The partners must have a mutual agency relationship.</li>
+                    <li data-aos="fade-right" data-aos-delay="100">
+                        <div class="include-icon">
+                            <img src="assets/images/icons/list_icon.png" alt="">
+                        </div>
+                        Minimum of two or more persons as partners.
+                    </li>
+                    <li data-aos="fade-right" data-aos-delay="150">
+                        <div class="include-icon">
+                            <img src="assets/images/icons/list_icon.png" alt="">
+                        </div>
+                        The persons must agree to share the profits of a business.
+                    </li>
+                    <li data-aos="fade-right" data-aos-delay="200">
+                        <div class="include-icon">
+                            <img src="assets/images/icons/list_icon.png" alt="">
+                        </div>
+                        Partnership firm business will be carried on by any or all of them acting for all.
+                    </li>
+                    <li data-aos="fade-right" data-aos-delay="250">
+                        <div class="include-icon">
+                            <img src="assets/images/icons/list_icon.png" alt="">
+                        </div>
+                        Firm must do a lawful business.
+                    </li>
+                    <li data-aos="fade-right" data-aos-delay="300">
+                        <div class="include-icon">
+                            <img src="assets/images/icons/list_icon.png" alt="">
+                        </div>
+                        The partners must have a mutual agency relationship.
+                    </li>
                 </ul>
             </section>
 
@@ -139,10 +165,26 @@
             <section id="disadvantages" class="section fade-in-up">
                 <h2>Disadvantages of forming a partnership firm:</h2>
                 <ul class="disadvantages-list">
-                    <li data-aos="fade-left" data-aos-delay="100">All the partners jointly liable for the debts and obligations of the business.</li>
-                    <li data-aos="fade-left" data-aos-delay="150">Partners are held personally liable for the actions of other partners.</li>
-                    <li data-aos="fade-left" data-aos-delay="200">Partnerships can be difficult to dissolve.</li>
-                    <li data-aos="fade-left" data-aos-delay="250">Partners may have different goals and objectives for the business, which can lead to conflict.</li>
+                    <li data-aos="fade-left" data-aos-delay="100">
+                        <div class="include-icon">
+                            <img src="assets/images/icons/list_icon.png" alt="">
+                        </div>All the partners jointly liable for the debts and obligations of the business.
+                    </li>
+                    <li data-aos="fade-left" data-aos-delay="150">
+                        <div class="include-icon">
+                            <img src="assets/images/icons/list_icon.png" alt="">
+                        </div>Partners are held personally liable for the actions of other partners.
+                    </li>
+                    <li data-aos="fade-left" data-aos-delay="200">
+                        <div class="include-icon">
+                            <img src="assets/images/icons/list_icon.png" alt="">
+                        </div>Partnerships can be difficult to dissolve.
+                    </li>
+                    <li data-aos="fade-left" data-aos-delay="250">
+                        <div class="include-icon">
+                            <img src="assets/images/icons/list_icon.png" alt="">
+                        </div>Partners may have different goals and objectives for the business, which can lead to conflict.
+                    </li>
                 </ul>
             </section>
 

@@ -131,7 +131,7 @@
     }
 
     .section {
-        margin-bottom: 3rem;
+        margin-bottom: 2rem;
         padding: 2rem;
         border-radius: 15px;
         background: #fff;
@@ -145,9 +145,18 @@
         transform: translateY(-2px);
     }
 
+    .concerns-list li {
+        font-size: 15px;
+    }
+
+    .concerns-list .include-icon img {
+        width: 20px;
+        height: auto;
+    }
+
     .section h2 {
         color: #FF7F00;
-        margin-bottom: 1.5rem;
+        /* margin-bottom: 1.5rem; */
         font-size: 1.8rem;
         font-weight: 600;
         display: flex;
@@ -165,29 +174,32 @@
 
     .section p {
         color: #4a5568;
-        margin-bottom: 1.5rem;
+        margin-bottom: 1rem;
         line-height: 1.8;
     }
 
     /* Company Types Grid */
     .company-types {
-        display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-        gap: 1.5rem;
-        margin-top: 2rem;
+        display: inline-grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 25px;
     }
 
     .company-type {
-        background: linear-gradient(135deg, #f7fafc 0%, #edf2f7 100%);
-        padding: 1.5rem;
-        border-radius: 12px;
-        border: 1px solid #e2e8f0;
-        transition: all 0.3s;
-        position: relative;
-        overflow: hidden;
+        display: flex;
+        align-items: center;
+        width: 100%;
+        border-radius: 50px;
+        background-color: #e7ecf3;
+        padding: 20px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
     }
 
-    .company-type::before {
+    .company-type .include-icon img {
+        margin-right: 10px;
+    }
+
+    /* .company-type::before {
         content: '';
         position: absolute;
         top: 0;
@@ -195,7 +207,7 @@
         right: 0;
         height: 4px;
         background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-    }
+    } */
 
     .company-type:hover {
         transform: translateY(-5px);
@@ -203,10 +215,11 @@
     }
 
     .company-type h3 {
-        color: #2d3748;
-        margin-bottom: 1rem;
-        font-size: 1.2rem;
+        color: #3f5a89;
+        /* margin-bottom: 1rem; */
+        font-size: 18px;
         font-weight: 600;
+        line-height: 30px;
     }
 
     .company-type p {
@@ -254,14 +267,14 @@
 
     .benefit-item h3 {
         color: #2d3748;
-        margin-bottom: 1rem;
+        /* margin-bottom: 1rem; */
         font-size: 1.1rem;
         font-weight: 600;
     }
 
     .benefit-item p {
         color: #4a5568;
-        font-size: 0.9rem;
+        font-size: 15px;
         line-height: 1.6;
     }
 
@@ -288,7 +301,9 @@
         transition: all 0.3s;
         display: flex;
         align-items: center;
+        font-size: 15px;
     }
+
 
     .documents-list li:hover {
         transform: translateX(5px);
@@ -433,7 +448,12 @@
     .include-icon {
         position: relative;
         display: inline-block;
-        margin-top: 20px;
+        margin-top: 5px;
+    }
+
+    .include-icon img {
+        width: 30px;
+        height: auto;
     }
 
     .include-icon i {
@@ -443,7 +463,7 @@
         z-index: 1;
     }
 
-    .include-icon::before {
+    /* .include-icon::before {
         content: '';
         position: absolute;
         top: -7px;
@@ -454,7 +474,7 @@
         border-radius: 50%;
         z-index: 0;
         animation: rotateBorder 10s linear infinite;
-    }
+    } */
 
     @keyframes rotateBorder {
         0% {
@@ -467,13 +487,131 @@
     }
 
 
-    .include-item.aos-init.aos-animate {
+    /* .include-item.aos-init.aos-animate {
         display: flex;
         align-items: center;
-        gap: 20px;
+        gap: 10px;
+    } */
+
+    .include-item {
+        /* display: flex;
+        align-items: center; */
+        width: 100%;
+        border-radius: 50px;
+        background-color: #e7ecf3;
+        padding: 20px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    }
+
+    .includes-grid {
+        display: inline-grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 25px;
+    }
+
+    .include-item p {
+        margin-bottom: 0rem;
+        padding-left: 38px;
+        font-size: 15px;
     }
 
     .benefit-item {
         border: 2px dashed #6611f5;
         box-shadow: rgb(105 18 245 / 32%) 4px 4px 13px 2px;
+    }
+
+    .includes-cont .include-item i {
+        color: #8913f2;
+    }
+
+    .include-item h3 {
+        color: #3f5a89;
+        /* margin-bottom: 1rem; */
+        font-size: 18px;
+        font-weight: 600;
+        line-height: 30px;
+    }
+
+    .include-item .include-icon i {
+        font-size: 1.1rem;
+    }
+
+    .includes-cont .include-item span {
+        font-size: 16px;
+        margin-bottom: 10px;
+    }
+
+    .include_heading .include-icon i {
+        margin-right: 10px;
+    }
+
+    .elements-list li {
+        font-size: 16px;
+        margin-bottom: 10px;
+    }
+
+    .elements-list .include-icon img {
+        width: 25px;
+        height: auto;
+    }
+
+    .disadvantages-list li {
+        font-size: 16px;
+        margin-bottom: 10px;
+    }
+
+    .disadvantages-list .include-icon img {
+        width: 25px;
+        height: auto;
+        margin-right: 10px;
+    }
+
+    .assistance-note h3 {
+        font-size: 21px;
+    }
+
+    .step_heading {
+        display: flex;
+        align-items: center;
+    }
+
+    .step-content .include-icon img {
+        width: 25px;
+        margin-right: 10px;
+    }
+
+    .step-content p {
+        margin-bottom: 0.6rem;
+    }
+
+    .company-type .include-icon i {
+        font-size: 19px;
+        margin-right: 10px;
+    }
+
+    .features-list li {
+        font-size: 16px;
+    }
+
+    .features-list .include-icon img {
+        margin-right: 10px;
+    }
+
+    .objectives-list li {
+        font-size: 16px;
+    }
+
+    .objectives-list .include-icon img {
+        margin-right: 10px;
+    }
+
+    .companies_ul li{
+        font-size: 15px;
+    }
+    .companies_dots span{
+        margin-right: 10px;
+    }
+
+    .company-types .company-type{
+        display: block;
     }
