@@ -54,41 +54,49 @@
             </div>
         </div>
 
-        <!-- LWF Registration Section -->
-        <div class="row">
-            <div class="col-12 px-0">
-                <div class="service-content-cont container-fluid px-0 fade-in">
-                    <div class="overview SPParagraph component-cont">
-                        <div class="container mb-4 overflow-hidden" id="lwf-overview">
-                            <h2>LWF Registration in Chennai</h2>
-                            <p class="mb-0">The Labour Welfare Fund Act is an important social security measure that provides financial assistance to workers and their dependents in times of need. The Act helps to improve the lives of workers and their families and contributes to the overall well-being of society.</p>
+        <div class="overview-section fade-in" id="overview">
+            <h2 class="section-title">LWF Registration in Chennai</h2>
+            <p class="section-description">
+                The Labour Welfare Fund Act is an important social security measure that provides financial assistance to workers and their dependents in times of need. The Act helps to improve the lives of workers and their families and contributes to the overall well-being of society.
+            </p>
+        </div>
+
+        <div class="benefits-section fade-in services_benefit visible">
+            <h2 class="section-title">Labour Welfare Fund (LWF) benefits</h2>
+            <div class="includes-grid food_license">
+                <div class="company-type aos-init aos-animate" data-aos="fade-up" data-aos-delay="100">
+                    <div class="include_heading">
+                        <div class="include-icon">
+                            <i class="fas fa-hospital"></i>
                         </div>
+                        <h3>Medical benefits</h3>
                     </div>
-                    <div class="Benefits SPBenefits component-cont">
-                        <div class="pb-0 mb-4 benefits-cont container overflow-hidden" id="lwf-benefits">
-                            <h2 class="mb-3">Labour Welfare Fund (LWF) benefits</h2>
-                            <ul class="benefits-ul">
-                                <div>
-                                    <h3>Medical benefits</h3>
-                                    <li class="bg-gray br-1">LWF provides financial assistance for medical expenses, such as hospitalization, surgery, and medicines.</li>
-                                </div>
-                                <div>
-                                    <h3>Education benefits</h3>
-                                    <li class="bg-gray br-1">LWF provides financial assistance for education expenses, such as tuition fees, books, and stationery.</li>
-                                </div>
-                                <div>
-                                    <h3>Housing benefits</h3>
-                                    <li class="bg-gray br-1">LWF provides financial assistance for housing expenses, such as rent, mortgage payments, and home improvement.</li>
-                                </div>
-                            </ul>
+                    <p>AuLWF provides financial assistance for medical expenses, such as hospitalization, surgery, and medicines.</p>
+                </div>
+                <div class="company-type aos-init aos-animate" data-aos="fade-up" data-aos-delay="100">
+                    <div class="include_heading">
+                        <div class="include-icon">
+                            <i class="fas fa-file-invoice-dollar"></i>
                         </div>
+                        <h3>Education benefits</h3>
                     </div>
+                    <p>LWF provides financial assistance for education expenses, such as tuition fees, books, and stationery.</p>
+                </div>
+                <div class="company-type aos-init aos-animate" data-aos="fade-up" data-aos-delay="100">
+                    <div class="include_heading">
+                        <div class="include-icon">
+                            <i class="fas fa-home"></i>
+                        </div>
+                        <h3>Housing benefits</h3>
+                    </div>
+                    <p>LWF provides financial assistance for housing expenses, such as rent, mortgage payments, and home improvement.</p>
                 </div>
             </div>
         </div>
 
+
         <!-- Steps Section -->
-        <div class="steps-section fade-in">
+        <div class="steps-section fade-in mb-0">
             <h2 class="section-title">MSME/Udyam Registration Online Process</h2>
             <div class="steps-container">
                 <div class="step-card">

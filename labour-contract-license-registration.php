@@ -2,6 +2,15 @@
 
 <link rel="stylesheet" href="./assets/css/servise-2.css">
 
+<style>
+    .profile-info h2 {
+        line-height: 28px;
+        font-size: 1.4rem;
+        color: #1a1a2e;
+        margin-bottom: 0.5rem;
+    }
+</style>
+
 <!-- Hero Banner -->
 <div class="hero-banner">
     <div class="floating-elements">
@@ -18,33 +27,55 @@
 <!-- Main Content -->
 <div class="main-content">
     <div class="container">
-        <!-- Applicability Section -->
-        <div class="benefits-section fade-in">
+        <div class="container mb-5 pb-5">
             <h2 class="section-title">The Labour Contract License Applicability</h2>
-            <div class="benefits-grid">
-                <div class="benefit-card">
-                    <div class="benefit-icon">
-                        <i class="fas fa-users"></i>
+            <div class="row">
+                <div class="card profile-card">
+                    <div class="profile-background"></div>
+                    <div class="profile-content">
+                        <div class="profile-avatar">
+                            <img src="assets/images/main-slider/icon_1.png" alt="Profile">
+                            <!-- <div class="status-ring"></div> -->
+                        </div>
+                        <div class="profile-info">
+                            <h2 class="text-center">Contractor Requirements</h2>
+                            <span class="label">Applies to any contractor who employed or employed twenty or more workers on any day of the year of accounting.</span>
+
+                        </div>
                     </div>
-                    <h3 class="benefit-title">Contractor Requirements</h3>
-                    <p class="benefit-description">Applies to any contractor who employed or employed twenty or more workers on any day of the year of accounting.</p>
                 </div>
-                <div class="benefit-card">
-                    <div class="benefit-icon">
-                        <i class="fas fa-building"></i>
+                <div class="card profile-card">
+                    <div class="profile-background"></div>
+                    <div class="profile-content">
+                        <div class="profile-avatar">
+                            <img src="assets/images/main-slider/icon_2.png" alt="Profile">
+                            <!-- <div class="status-ring"></div> -->
+                        </div>
+                        <div class="profile-info">
+                            <h2 class="text-center">Establishment Size</h2>
+                            <span class="label">Applies to any establishment where more than twenty workmen are employed as contract labour.</span>
+
+                        </div>
                     </div>
-                    <h3 class="benefit-title">Establishment Size</h3>
-                    <p class="benefit-description">Applies to any establishment where more than twenty workmen are employed as contract labour.</p>
                 </div>
-                <div class="benefit-card">
-                    <div class="benefit-icon">
-                        <i class="fas fa-calendar-times"></i>
+                <div class="card profile-card">
+                    <div class="profile-background"></div>
+                    <div class="profile-content">
+                        <div class="profile-avatar">
+                            <img src="assets/images/main-slider/icon_3.png" alt="Profile">
+                            <!-- <div class="status-ring"></div> -->
+                        </div>
+                        <div class="profile-info">
+                            <h2 class="text-center">Exemptions</h2>
+                            <span class="label">Does not apply to establishments with intermittent work or those in Special Economic Zones (SEZ).</span>
+
+                        </div>
                     </div>
-                    <h3 class="benefit-title">Exemptions</h3>
-                    <p class="benefit-description">Does not apply to establishments with intermittent work or those in Special Economic Zones (SEZ).</p>
                 </div>
             </div>
         </div>
+        <!-- Applicability Section -->
+
 
         <!-- Contractor Definition -->
         <div class="overview-section fade-in">

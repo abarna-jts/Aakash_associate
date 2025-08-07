@@ -66,19 +66,19 @@
             <h2 class="section-title">Benefits of Professional Tax Registration</h2>
             <div class="benefits-list">
                 <div class="benefit-item">
-                    <h3 class="benefit-title">Avoid Penalties</h3>
+                    <h3 class="benefit-title"><img src="assets/images/icons/list_icon.png" style="width: 30px;height:auto; margin-right:10px;" alt="">Avoid Penalties</h3>
                     <p class="benefit-description">Prevent late payment penalties that can increase over time.</p>
                 </div>
                 <div class="benefit-item">
-                    <h3 class="benefit-title">Tax Deductions</h3>
+                    <h3 class="benefit-title"><img src="assets/images/icons/list_icon.png" style="width: 30px;height:auto; margin-right:10px;"  alt="">Tax Deductions</h3>
                     <p class="benefit-description">Claim professional tax payments as deductions on your income tax return.</p>
                 </div>
                 <div class="benefit-item">
-                    <h3 class="benefit-title">Legal Compliance</h3>
+                    <h3 class="benefit-title"><img src="assets/images/icons/list_icon.png" style="width: 30px;height:auto; margin-right:10px;"  alt="">Legal Compliance</h3>
                     <p class="benefit-description">Fulfill mandatory requirements in most Indian states for salaried individuals.</p>
                 </div>
                 <div class="benefit-item">
-                    <h3 class="benefit-title">Easy Process</h3>
+                    <h3 class="benefit-title"><img src="assets/images/icons/list_icon.png" style="width: 30px;height:auto; margin-right:10px;"  alt="">Easy Process</h3>
                     <p class="benefit-description">Simple registration and payment procedures.</p>
                 </div>
             </div>
@@ -89,35 +89,35 @@
             <h2 class="section-title">Required Documents</h2>
             <div class="documents-list">
                 <div class="document-item">
-                    <i class="fas fa-check-circle"></i>
+                    <img src="assets/images/icons/list_icon.png" style="width: 30px;height:auto; margin-right:10px;" alt="">
                     <span>PAN card of the company/LLP (attested by director)</span>
                 </div>
                 <div class="document-item">
-                    <i class="fas fa-check-circle"></i>
+                    <img src="assets/images/icons/list_icon.png" style="width: 30px;height:auto; margin-right:10px;" alt="">
                     <span>Company bank details (cancelled cheque & statement)</span>
                 </div>
                 <div class="document-item">
-                    <i class="fas fa-check-circle"></i>
+                    <img src="assets/images/icons/list_icon.png" style="width: 30px;height:auto; margin-right:10px;" alt="">
                     <span>Partners' consent statement (board resolutions)</span>
                 </div>
                 <div class="document-item">
-                    <i class="fas fa-check-circle"></i>
+                    <img src="assets/images/icons/list_icon.png" style="width: 30px;height:auto; margin-right:10px;" alt="">
                     <span>Attendance and salary registers</span>
                 </div>
                 <div class="document-item">
-                    <i class="fas fa-check-circle"></i>
+                    <img src="assets/images/icons/list_icon.png" style="width: 30px;height:auto; margin-right:10px;" alt="">
                     <span>Incorporation certificates (AoA, LLP, MoA copies)</span>
                 </div>
                 <div class="document-item">
-                    <i class="fas fa-check-circle"></i>
+                    <img src="assets/images/icons/list_icon.png" style="width: 30px;height:auto; margin-right:10px;" alt="">
                     <span>Business place proof with NOC from owner</span>
                 </div>
                 <div class="document-item">
-                    <i class="fas fa-check-circle"></i>
+                    <img src="assets/images/icons/list_icon.png" style="width: 30px;height:auto; margin-right:10px;" alt="">
                     <span>Directors' photos, ID & address proof</span>
                 </div>
                 <div class="document-item">
-                    <i class="fas fa-check-circle"></i>
+                    <img src="assets/images/icons/list_icon.png" style="width: 30px;height:auto; margin-right:10px;" alt="">
                     <span>Shop and establishment certificate</span>
                 </div>
             </div>

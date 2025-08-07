@@ -2,6 +2,7 @@
 
 <link rel="stylesheet" href="./assets/css/servise-2.css">
 
+
 <!-- Hero Banner -->
 <div class="hero-banner">
     <div class="floating-elements">
@@ -34,6 +35,103 @@
             </p>
         </div>
 
+        <div class="container-fluid mb-5">
+            <section class="offer-one style-two">
+                <!-- <div class="offer-one_color"></div> -->
+                <!-- <div class="offer-one_bg-color" data-parallax='{"y" : 120}'></div> -->
+                <div class="auto-container">
+                    <div class="row clearfix">
+
+                        <!-- Image Column -->
+                        <div class="offer-one_image-column col-lg-6 col-md-12 col-sm-12">
+                            <div class="offer-one_image-outer">
+                                <div class="offer-one_images_outer">
+                                    <!-- Image -->
+                                    <div class="offer-one_image active">
+                                        <img src="assets/images/resource/offer-1.jpg" alt="" />
+                                    </div>
+                                    <!-- Image -->
+                                    <div class="offer-one_image two">
+                                        <img src="assets/images/resource/offer-2.jpg" alt="" />
+                                    </div>
+                                    <!-- Image -->
+                                    <div class="offer-one_image three">
+                                        <img src="assets/images/resource/offer-3.jpg" alt="" />
+                                    </div>
+                                    <!-- Image -->
+                                    <div class="offer-one_image four">
+                                        <img src="assets/images/resource/offer-4.jpg" alt="" />
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Content Column -->
+                        <div class="offer-one_content-column col-lg-6 col-md-12 col-sm-12">
+                            <div class="offer-one_content-outer">
+                                <!-- Sec Title -->
+                                <div class="sec-title title-anim">
+                                    <!-- <div class="sec-title_title">
+                                    what can we offer
+                                    <div class="sec-title_dots">
+                                        <span></span>
+                                        <span></span>
+                                        <span></span>
+                                    </div>
+                                </div> -->
+                                    <h2 class="sec-title_heading">Benefits of GST Registration</h2>
+                                </div>
+                                <div class="offer-one_titles">
+                                    <!-- One -->
+                                    <div class="offer-one_title active">
+                                        <div class="benefit_class d-flex align-items-center">
+                                            <div class="benefit-icon">
+                                                <i class="fas fa-search-dollar"></i>
+                                            </div>
+                                            <h3 class="offer-one_heading"><a href="service-detail.html">Input Tax Credit</a></h3>
+                                        </div>
+                                        <p>Claim credit for taxes paid on purchases to reduce your overall tax liability.</p>
+                                        <a class="offer-one_arrow" href="service-detail.html">
+                                            <img src="assets/images/icons/offer_arrow.svg" alt="" />
+                                        </a>
+                                    </div>
+                                    <!-- Two -->
+                                    <div class="offer-one_title">
+                                        <div class="benefit_class d-flex align-items-center">
+                                            <div class="benefit-icon">
+                                                <i class="fas fa-globe-asia"></i>
+                                            </div>
+                                            <h3 class="offer-one_heading"><a href="service-detail.html">National Market Access</a></h3>
+                                        </div>
+                                        <p>Operate seamlessly across state borders without tax barriers.</p>
+                                        <a class="offer-one_arrow" href="service-detail.html">
+                                            <img src="assets/images/icons/offer_arrow.svg" alt="" />
+                                        </a>
+                                    </div>
+                                    <!-- Three -->
+                                    <div class="offer-one_title">
+                                        <div class="benefit_class d-flex align-items-center">
+                                            <div class="benefit-icon">
+                                                <i class="fas fa-file-invoice-dollar"></i>
+                                            </div>
+                                            <h3 class="offer-one_heading"><a href="service-detail.html">Improved Compliance</a></h3>
+                                        </div>
+                                        <p>Simplified tax structure with unified returns and payments.</p>
+                                        <a class="offer-one_arrow" href="service-detail.html">
+                                            <img src="assets/images/icons/offer_arrow.svg" alt="" />
+                                        </a>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </section>
+
+        </div>
+
         <!-- MSME Benefits Section -->
         <div class="benefits-section fade-in">
             <h2 class="section-title">Benefits of MSME Registration</h2>
@@ -50,36 +148,12 @@
             </div>
         </div>
 
+        
+
         <!-- GST Benefits Section -->
-        <div class="benefits-section fade-in">
-            <h2 class="section-title">Benefits of GST Registration</h2>
-            <div class="benefits-grid">
-                <div class="benefit-card">
-                    <div class="benefit-icon">
-                        <i class="fas fa-search-dollar"></i>
-                    </div>
-                    <h3 class="benefit-title">Input Tax Credit</h3>
-                    <p class="benefit-description">Claim credit for taxes paid on purchases to reduce your overall tax liability.</p>
-                </div>
-                <div class="benefit-card">
-                    <div class="benefit-icon">
-                        <i class="fas fa-globe-asia"></i>
-                    </div>
-                    <h3 class="benefit-title">National Market Access</h3>
-                    <p class="benefit-description">Operate seamlessly across state borders without tax barriers.</p>
-                </div>
-                <div class="benefit-card">
-                    <div class="benefit-icon">
-                        <i class="fas fa-file-invoice-dollar"></i>
-                    </div>
-                    <h3 class="benefit-title">Improved Compliance</h3>
-                    <p class="benefit-description">Simplified tax structure with unified returns and payments.</p>
-                </div>
-            </div>
-        </div>
 
         <!-- GST Types Section -->
-        <div class="limitations-section fade-in">
+        <div class="limitations-section fade-in mb-5">
             <h2 class="section-title">Types of GST in India</h2>
             <ul class="limitations-list">
                 <li class="limitation-item"><strong>CGST:</strong> Central GST levied by central government on intra-state supplies</li>
@@ -90,37 +164,89 @@
         </div>
 
         <!-- MSME Steps Section (original remains unchanged) -->
-        <div class="steps-section fade-in">
+        <!-- <div class="steps-section fade-in">
             <h2 class="section-title">MSME/Udyam Registration Online Process</h2>
-            <!-- Original MSME steps content... -->
-        </div>
+        </div> -->
 
-        <!-- GST Registration Steps -->
-        <div class="steps-section fade-in">
+        <div class="container">
             <h2 class="section-title">GST Registration Process</h2>
-            <div class="steps-container">
-                <div class="step-card">
-                    <div class="step-number">1</div>
-                    <h3 class="step-title">Application & Login</h3>
-                    <p class="step-description">Apply on GSTN portal with required documents and information.</p>
+            <div class="process-one__top">
+                <div class="process-one__shape-2">
+                    <img src="assets/images/main-slider/process_line.png" alt="">
                 </div>
-                <div class="step-card">
-                    <div class="step-number">2</div>
-                    <h3 class="step-title">Documents & Verification</h3>
-                    <p class="step-description">Verify email/mobile and complete Aadhaar authentication or physical verification.</p>
-                </div>
-                <div class="step-card">
-                    <div class="step-number">3</div>
-                    <h3 class="step-title">Submission for GST</h3>
-                    <p class="step-description">Submit application to receive ARN number.</p>
-                </div>
-                <div class="step-card">
-                    <div class="step-number">4</div>
-                    <h3 class="step-title">Approval GSTN</h3>
-                    <p class="step-description">Receive GSTIN and begin filing returns.</p>
+                <div class="row">
+                    <!--Process One Single Start-->
+                    <div class="col-xl-3 col-lg-6 col-md-6">
+                        <div class="process-one__single process-one__single--one">
+                            <div class="process-one__icon-box">
+                                <div class="process-one__count-box"></div>
+                                <div class="process-one__icon">
+                                    <div class="step-number">1</div>
+                                </div>
+                            </div>
+                            <div class="process-one__content">
+                                <h4 class="process-one__title">Application & Login</h4>
+                                <p class="process-one__text">Apply on GSTN portal with required documents and information.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <!--Process One Single End-->
+                    <!--Process One Single Start-->
+                    <div class="col-xl-3 col-lg-6 col-md-6">
+                        <div class="process-one__single process-one__single--two">
+                            <div class="process-one__icon-box">
+                                <div class="process-one__count-box"></div>
+                                <div class="process-one__icon">
+                                    <div class="step-number">2</div>
+                                </div>
+                            </div>
+                            <div class="process-one__content">
+                                <h4 class="process-one__title">Documents & Verification</h4>
+                                <p class="process-one__text">Verify email/mobile and complete Aadhaar authentication or physical verification.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <!--Process One Single End-->
+                    <!--Process One Single Start-->
+                    <div class="col-xl-3 col-lg-6 col-md-6">
+                        <div class="process-one__single process-one__single--three">
+                            <div class="process-one__icon-box">
+                                <div class="process-one__count-box"></div>
+                                <div class="process-one__icon">
+                                    <div class="step-number">3</div>
+                                </div>
+                            </div>
+                            <div class="process-one__content">
+                                <h4 class="process-one__title">Submission for GST</h4>
+                                <p class="process-one__text">Submit application to receive ARN number.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <!--Process One Single End-->
+                    <!--Process One Single Start-->
+                    <div class="col-xl-3 col-lg-6 col-md-6">
+                        <div class="process-one__single process-one__single--four">
+                            <div class="process-one__icon-box">
+                                <div class="process-one__count-box"></div>
+                                <div class="process-one__icon">
+                                    <div class="step-number">4</div>
+                                </div>
+                            </div>
+                            <div class="process-one__content">
+                                <h4 class="process-one__title">Approval GSTN</h4>
+                                <p class="process-one__text">Receive GSTIN and begin filing returns.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <!--Process One Single End-->
                 </div>
             </div>
         </div>
+
 
         <!-- GST Amendment Section -->
         <div class="limitations-section fade-in">

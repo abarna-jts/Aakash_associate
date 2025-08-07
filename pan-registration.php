@@ -26,37 +26,44 @@
             </p>
         </div>
 
-        <!-- Benefits Section -->
-        <div class="benefits-section fade-in">
+        <div class="benefits-section fade-in services_benefit visible">
             <h2 class="section-title">Features of PAN Card</h2>
-            <div class="benefits-grid">
-                <div class="benefit-card">
-                    <div class="benefit-icon">
-                        <i class="fas fa-infinity"></i>
+            <div class="includes-grid food_license">
+                <div class="company-type aos-init aos-animate" data-aos="fade-up" data-aos-delay="100">
+                    <div class="include_heading">
+                        <div class="include-icon">
+                            <i class="fas fa-infinity"></i>
+                        </div>
+                        <h3>Lifetime Validity</h3>
                     </div>
-                    <h3 class="benefit-title">Lifetime Validity</h3>
-                    <p class="benefit-description">The PAN Card requires no renewal and is valid for a lifetime.</p>
+                    <p>The PAN Card requires no renewal and is valid for a lifetime.</p>
                 </div>
-                <div class="benefit-card">
-                    <div class="benefit-icon">
-                        <i class="fas fa-file-invoice-dollar"></i>
+                <div class="company-type aos-init aos-animate" data-aos="fade-up" data-aos-delay="100">
+                    <div class="include_heading">
+                        <div class="include-icon">
+                            <i class="fas fa-file-invoice-dollar"></i>
+                        </div>
+                        <h3>Tax Filing</h3>
                     </div>
-                    <h3 class="benefit-title">Tax Filing</h3>
-                    <p class="benefit-description">PAN is mandatory to file ITR and for payment of Direct Taxes.</p>
+                    <p>PAN is mandatory to file ITR and for payment of Direct Taxes.</p>
                 </div>
-                <div class="benefit-card">
-                    <div class="benefit-icon">
-                        <i class="fas fa-id-card"></i>
+                <div class="company-type aos-init aos-animate" data-aos="fade-up" data-aos-delay="100">
+                    <div class="include_heading">
+                        <div class="include-icon">
+                            <i class="fas fa-id-card"></i>
+                        </div>
+                        <h3>Unique Identification</h3>
                     </div>
-                    <h3 class="benefit-title">Unique Identification</h3>
-                    <p class="benefit-description">The PAN is a ten-digit alphanumeric code provided by the income tax department.</p>
+                    <p>The PAN is a ten-digit alphanumeric code provided by the income tax department.</p>
                 </div>
-                <div class="benefit-card">
-                    <div class="benefit-icon">
-                        <i class="fas fa-globe-asia"></i>
+                <div class="company-type aos-init aos-animate" data-aos="fade-up" data-aos-delay="100">
+                    <div class="include_heading">
+                        <div class="include-icon">
+                            <i class="fas fa-globe-asia"></i>
+                        </div>
+                        <h3>For All Nationals</h3>
                     </div>
-                    <h3 class="benefit-title">For All Nationals</h3>
-                    <p class="benefit-description">Both foreign nationals and Indians can acquire PAN.</p>
+                    <p>Both foreign nationals and Indians can acquire PAN.</p>
                 </div>
             </div>
         </div>
@@ -87,73 +94,87 @@
                 </div>
             </div>
         </div>
-
-        <!-- Documents Section -->
-        <div class="documents-section fade-in">
+        
+        <div class="benefits-section fade-in services_benefit">
             <h2 class="section-title">Documents Required</h2>
-            <div class="documents-grid">
-                <div class="document-item">
-                    <i class="fas fa-birthday-cake document-icon"></i>
-                    <h3 class="document-title">Proof of Date of Birth</h3>
+            <div class="includes-grid food_license">
+                <div class="company-type aos-init aos-animate" data-aos="fade-up" data-aos-delay="100">
+                    <div class="include_heading">
+                        <div class="include-icon">
+                            <i class="fas fa-birthday-cake document-icon"></i>
+                        </div>
+                        <h3>Proof of Date of Birth</h3>
+                    </div>
                 </div>
-                <div class="document-item">
-                    <i class="fas fa-home document-icon"></i>
-                    <h3 class="document-title">Address Proof</h3>
-                    <p class="document-desc">(Electricity/telephone bill)</p>
+                <div class="company-type aos-init aos-animate" data-aos="fade-up" data-aos-delay="100">
+                    <div class="include_heading">
+                        <div class="include-icon">
+                            <i class="fas fa-home"></i>
+                        </div>
+                        <h3>Address Proof</h3>
+                    </div>
+                    <p>(Electricity/telephone bill)</p>
                 </div>
-                <div class="document-item">
-                    <i class="fas fa-handshake document-icon"></i>
-                    <h3 class="document-title">Partnership Deed</h3>
-                    <p class="document-desc">For partnership firms</p>
+                <div class="company-type aos-init aos-animate" data-aos="fade-up" data-aos-delay="100">
+                    <div class="include_heading">
+                        <div class="include-icon">
+                            <i class="fas fa-handshake document-icon"></i>
+                        </div>
+                        <h3>Partnership Deed</h3>
+                    </div>  
+                    <p>For partnership firms</p>
                 </div>
-                <div class="document-item">
-                    <i class="fas fa-id-badge document-icon"></i>
-                    <h3 class="document-title">Voter ID/Aadhaar</h3>
+                <div class="company-type aos-init aos-animate" data-aos="fade-up" data-aos-delay="100">
+                    <div class="include_heading">
+                        <div class="include-icon">
+                            <i class="fas fa-id-badge"></i>
+                        </div>
+                        <h3>Voter ID/Aadhaar</h3>
+                    </div>
                 </div>
-                <div class="document-item">
-                    <i class="fas fa-camera document-icon"></i>
-                    <h3 class="document-title">Passport Photo</h3>
+                <div class="company-type aos-init aos-animate" data-aos="fade-up" data-aos-delay="100">
+                    <div class="include_heading">
+                        <div class="include-icon">
+                            <i class="fas fa-camera"></i>
+                        </div>
+                        <h3>Passport Photo</h3>
+                    </div>
                 </div>
-                <div class="document-item">
-                    <i class="fas fa-building document-icon"></i>
-                    <h3 class="document-title">Incorporation Certificate</h3>
-                    <p class="document-desc">For companies</p>
+                <div class="company-type aos-init aos-animate" data-aos="fade-up" data-aos-delay="100">
+                    <div class="include_heading">
+                        <div class="include-icon">
+                            <i class="fas fa-building"></i>
+                        </div>
+                        <h3>Incorporation Certificate</h3>
+                    </div>
+                    <p>For companies</p>
                 </div>
             </div>
         </div>
 
-        <!-- Correction Section -->
-        <div class="correction-section fade-in">
+
+        <div class="limitations-section fade-in visible">
             <h2 class="section-title">PAN Correction Process</h2>
             <p class="section-description">
                 PAN card correction in India is the process of making changes to the details mentioned on a PAN card. To correct the details on your PAN card, you will need to fill out the 'Request for New PAN Card or/and Changes or Correction in PAN Data' form. This form is available online or at any PAN card issuing center.
             </p>
+            <h2 class="section-title">Do's and Don'ts :</h2>
+            <h2 class="section-title">Do's</h2>
+            <ul class="limitations-list">
+                <li class="limitation-item">Fill all details as per your address and identity proof documents</li>
+                <li class="limitation-item">Provide correct contact details and complete address</li>
+                <li class="limitation-item">Get thumb impression attested by notary/Magistrate if required</li>
+                <li class="limitation-item">Fill the application form in capital letters</li>
+            </ul>
+            <h2 class="section-title">Don'ts</h2>
+            <ul class="limitations-list">
+                <li class="limitation-item">Don't overwrite or make corrections in the form</li>
+                <li class="limitation-item">Don't apply for new PAN if old one is lost/stolen (request reprint instead)</li>
+                <li class="limitation-item">Don't use initials in name columns</li>
+                <li class="limitation-item">Don't submit unclear or incomplete documents</li>
+            </ul>
         </div>
 
-        <!-- Do's and Don'ts Section -->
-        <div class="dos-donts-section fade-in">
-            <h2 class="section-title">Do's and Don'ts</h2>
-            <div class="dos-donts-container">
-                <div class="dos-column">
-                    <h3 class="dos-title"><i class="fas fa-check-circle"></i> Do's</h3>
-                    <ul class="dos-list">
-                        <li>Fill all details as per your address and identity proof documents</li>
-                        <li>Provide correct contact details and complete address</li>
-                        <li>Get thumb impression attested by notary/Magistrate if required</li>
-                        <li>Fill the application form in capital letters</li>
-                    </ul>
-                </div>
-                <div class="donts-column">
-                    <h3 class="donts-title"><i class="fas fa-times-circle"></i> Don'ts</h3>
-                    <ul class="donts-list">
-                        <li>Don't overwrite or make corrections in the form</li>
-                        <li>Don't apply for new PAN if old one is lost/stolen (request reprint instead)</li>
-                        <li>Don't use initials in name columns</li>
-                        <li>Don't submit unclear or incomplete documents</li>
-                    </ul>
-                </div>
-            </div>
-        </div>
     </div>
 </div>
 

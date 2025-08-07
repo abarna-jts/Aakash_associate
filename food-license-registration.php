@@ -35,136 +35,234 @@
         </div>
 
         <!-- Benefits Section - Combined -->
-        <div class="benefits-section fade-in">
-            <h2 class="section-title">Benefits of Registration</h2>
-            <div class="benefits-grid">
-                <!-- MSME Benefits -->
-                <div class="benefit-card">
-                    <div class="benefit-icon">
-                        <i class="fas fa-hand-holding-usd"></i>
+        <div class="benefits-section fade-in services_benefit">
+            <h2 class="section-title">Food License registration includes</h2>
+            <div class="includes-grid">
+                <div class="company-type aos-init aos-animate" data-aos="fade-up" data-aos-delay="100">
+                    <div class="include-icon">
+                        <i class="fas fa-signature"></i>
                     </div>
-                    <h3 class="benefit-title">MSME: Government Schemes</h3>
-                    <p>Access to Credit Guarantee Scheme, public procurement policy, and advantages in government tenders.</p>
+                    <h3>Document Preparation</h3>
                 </div>
-                
-                <!-- FSSAI Benefits -->
-                <div class="benefit-card">
-                    <div class="benefit-icon">
-                        <i class="fas fa-utensils"></i>
+                <div class="company-type aos-init aos-animate" data-aos="fade-up" data-aos-delay="100">
+                    <div class="include-icon">
+                        <i class="fas fa-id-card"></i>
                     </div>
-                    <h3 class="benefit-title">FSSAI: Consumer Trust</h3>
-                    <p>Builds customer confidence in your food safety standards and quality compliance.</p>
+                    <h3>Application Filing</h3>
                 </div>
-                
-                <div class="benefit-card">
-                    <div class="benefit-icon">
-                        <i class="fas fa-university"></i>
+                <div class="company-type aos-init aos-animate" data-aos="fade-up" data-aos-delay="100">
+                    <div class="include-icon">
+                        <i class="fas fa-search"></i>
                     </div>
-                    <h3 class="benefit-title">MSME: Easier Financing</h3>
-                    <p>Banks and financial institutions prefer lending to registered MSMEs.</p>
+                    <h3>Eligibility Consultation</h3>
                 </div>
-                
-                <div class="benefit-card">
-                    <div class="benefit-icon">
+                <div class="company-type aos-init aos-animate" data-aos="fade-up" data-aos-delay="100">
+                    <div class="include-icon">
+                        <i class="fas fa-file-invoice-dollar"></i>
+                    </div>
+                    <h3>Application Drafting</h3>
+                </div>
+                <div class="company-type aos-init aos-animate" data-aos="fade-up" data-aos-delay="100">
+                    <div class="include-icon">
                         <i class="fas fa-certificate"></i>
                     </div>
-                    <h3 class="benefit-title">Both: Increased Credibility</h3>
-                    <p>Registration gives businesses a more professional and trustworthy image.</p>
+                    <h3>Government Fees</h3>
                 </div>
-                
-                <div class="benefit-card">
-                    <div class="benefit-icon">
-                        <i class="fas fa-percentage"></i>
+
+            </div>
+        </div>
+
+        <div class="container mb-5 pb-5">
+            <div class="row">
+                <div class="card profile-card">
+                    <div class="profile-background"></div>
+                    <div class="profile-content">
+                        <div class="profile-avatar">
+                            <img src="assets/images/main-slider/1_.png" alt="Profile">
+                            <div class="status-ring"></div>
+                        </div>
+                        <div class="profile-info">
+                            <h2 class="text-center">Basic Registration</h2>
+                            <span class="label">This type of registration is for small businesses with an annual turnover of up to Rs. 12 lakhs.</span>
+
+                        </div>
                     </div>
-                    <h3 class="benefit-title">MSME: Tax Benefits</h3>
-                    <p>Registered MSMEs may be eligible for certain tax benefits and lower rates.</p>
                 </div>
-                
-                <div class="benefit-card">
-                    <div class="benefit-icon">
-                        <i class="fas fa-clipboard-check"></i>
+                <div class="card profile-card">
+                    <div class="profile-background"></div>
+                    <div class="profile-content">
+                        <div class="profile-avatar">
+                            <img src="assets/images/main-slider/2_.png" alt="Profile">
+                            <div class="status-ring"></div>
+                        </div>
+                        <div class="profile-info">
+                            <h2 class="text-center">State License</h2>
+                            <span class="label">This type of registration is for medium-sized businesses with an annual turnover of up to Rs. 20 crores.</span>
+
+                        </div>
                     </div>
-                    <h3 class="benefit-title">FSSAI: Legal Compliance</h3>
-                    <p>Meets mandatory food safety regulations and avoids legal penalties.</p>
+                </div>
+                <div class="card profile-card">
+                    <div class="profile-background"></div>
+                    <div class="profile-content">
+                        <div class="profile-avatar">
+                            <img src="assets/images/main-slider/3_.png" alt="Profile">
+                            <div class="status-ring"></div>
+                        </div>
+                        <div class="profile-info">
+                            <h2 class="text-center">Central License</h2>
+                            <span class="label">This type of registration is for large businesses with an annual turnover of over Rs. 20 crores.</span>
+
+                        </div>
+                    </div>
                 </div>
             </div>
         </div>
 
-        <!-- FSSAI License Types Section -->
-        <div class="steps-section fade-in" id="fssai-types">
-            <h2 class="section-title">FSSAI License Types</h2>
-            <div class="steps-container">
-                <div class="step-card">
-                    <div class="step-number">1</div>
-                    <h3 class="step-title">Basic Registration</h3>
-                    <p>For small businesses with annual turnover up to ₹12 lakhs.</p>
-                </div>
-                <div class="step-card">
-                    <div class="step-number">2</div>
-                    <h3 class="step-title">State License</h3>
-                    <p>For medium businesses with turnover up to ₹20 crores.</p>
-                </div>
-                <div class="step-card">
-                    <div class="step-number">3</div>
-                    <h3 class="step-title">Central License</h3>
-                    <p>For large businesses with turnover over ₹20 crores.</p>
-                </div>
-            </div>
-        </div>
-
-        <!-- MSME Registration Steps -->
-        <div class="steps-section fade-in" id="msme-steps">
+        <div class="container">
             <h2 class="section-title">MSME/Udyam Registration Process</h2>
-            <div class="steps-container">
-                <div class="step-card">
-                    <div class="step-number">1</div>
-                    <h3 class="step-title">Applicant KYC Details</h3>
-                    <p>Use your individual Aadhaar number to initiate the process.</p>
+            <div class="process-one__top">
+                <div class="process-one__shape-2">
+                    <img src="assets/images/main-slider/process_line.png" alt="">
                 </div>
-                <div class="step-card">
-                    <div class="step-number">2</div>
-                    <h3 class="step-title">Verify PAN & Aadhaar</h3>
-                    <p>Both documents are verified through government portals.</p>
-                </div>
-                <div class="step-card">
-                    <div class="step-number">3</div>
-                    <h3 class="step-title">File Application</h3>
-                    <p>Complete the online form to receive your Udyam number.</p>
-                </div>
-                <div class="step-card">
-                    <div class="step-number">4</div>
-                    <h3 class="step-title">Approval Certificate</h3>
-                    <p>Generate your official Udyam registration certificate.</p>
+                <div class="row">
+                    <!--Process One Single Start-->
+                    <div class="col-xl-3 col-lg-6 col-md-6">
+                        <div class="process-one__single process-one__single--one">
+                            <div class="process-one__icon-box">
+                                <div class="process-one__count-box"></div>
+                                <div class="process-one__icon">
+                                    <div class="step-number">1</div>
+                                </div>
+                            </div>
+                            <div class="process-one__content">
+                                <h4 class="process-one__title">Login & Online Application</h4>
+                                <p class="process-one__text">Our team will Fill out the FSSAI licensing registration form on the FSSAI portal.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <!--Process One Single End-->
+                    <!--Process One Single Start-->
+                    <div class="col-xl-3 col-lg-6 col-md-6">
+                        <div class="process-one__single process-one__single--two">
+                            <div class="process-one__icon-box">
+                                <div class="process-one__count-box"></div>
+                                <div class="process-one__icon">
+                                    <div class="step-number">2</div>
+                                </div>
+                            </div>
+                            <div class="process-one__content">
+                                <h4 class="process-one__title">Confirmation & Submission</h4>
+                                <p class="process-one__text">We will get confirmation from applicant side and make the payment of the application fee.
+                                    Follow up with the department for any application updates.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <!--Process One Single End-->
+                    <!--Process One Single Start-->
+                    <div class="col-xl-3 col-lg-6 col-md-6">
+                        <div class="process-one__single process-one__single--three">
+                            <div class="process-one__icon-box">
+                                <div class="process-one__count-box"></div>
+                                <div class="process-one__icon">
+                                    <div class="step-number">3</div>
+                                </div>
+                            </div>
+                            <div class="process-one__content">
+                                <h4 class="process-one__title">Inspection & Approval</h4>
+                                <p class="process-one__text">The Food Inspector will review your application and approve the license FSSAI Certificate will be generated.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <!--Process One Single End-->
+                    <!--Process One Single Start-->
+                    <div class="col-xl-3 col-lg-6 col-md-6">
+                        <div class="process-one__single process-one__single--four">
+                            <div class="process-one__icon-box">
+                                <div class="process-one__count-box"></div>
+                                <div class="process-one__icon">
+                                    <div class="step-number">4</div>
+                                </div>
+                            </div>
+                            <div class="process-one__content">
+                                <h4 class="process-one__title">Apply FSSAI now!</h4>
+                                <p class="process-one__text">By getting an FSSAI license, you can help to ensure that your food business
+                                    is safe and compliant with the law. This will help you to build customer trust and avoid legal problems.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <!--Process One Single End-->
                 </div>
             </div>
         </div>
 
-        <!-- FSSAI Documents Section -->
-        <div class="documents-section fade-in" id="fssai-documents">
+        <div class="benefits-section fade-in services_benefit">
             <h2 class="section-title">FSSAI Required Documents</h2>
-            <ul class="documents-list">
-                <li><strong>Authority Letter:</strong> Authorizing the application filer</li>
-                <li><strong>Rent Agreement:</strong> For business premises (if rented)</li>
-                <li><strong>Utility Bill:</strong> Proof of commercial property</li>
-                <li><strong>Form IX:</strong> For food safety management system</li>
-                <li><strong>Declaration Form:</strong> Verifying application accuracy</li>
-                <li><strong>Property Papers:</strong> For owned premises</li>
-                <li><strong>Food Safety Plan:</strong> Your safety management system</li>
-                <li><strong>KYC Proofs:</strong> Aadhaar/PAN of owners/partners</li>
-            </ul>
+            <div class="includes-grid food_license">
+                <div class="company-type aos-init aos-animate" data-aos="fade-up" data-aos-delay="100">
+                    <div class="include_heading">
+                        <h3>1. Authority Letter</h3>
+                    </div>
+                    <p>Authorizing the application filer</p>
+                </div>
+                <div class="company-type aos-init aos-animate" data-aos="fade-up" data-aos-delay="100">
+                    <div class="include_heading">
+                    <h3>2. Rent Agreement</h3>
+                    </div>
+                    <p>For business premises (if rented)</p>
+                </div>
+                <div class="company-type aos-init aos-animate" data-aos="fade-up" data-aos-delay="100">
+                    <div class="include_heading">
+                    <h3>3. Utility Bill</h3>
+                    </div>
+                    <p>Proof of commercial property</p>
+                </div>
+                <div class="company-type aos-init aos-animate" data-aos="fade-up" data-aos-delay="100">
+                    <div class="include_heading">
+                    <h3>4. Form IX</h3>
+                    </div>
+                    <p>For food safety management system</p>
+                </div>
+                <div class="company-type aos-init aos-animate" data-aos="fade-up" data-aos-delay="100">
+                    <div class="include_heading">
+                    <h3>5. Declaration Form</h3>
+                    </div>
+                    <p>Verifying application accuracy</p>
+                </div>
+                <div class="company-type aos-init aos-animate" data-aos="fade-up" data-aos-delay="100">
+                    <div class="include_heading">
+                    <h3>6. Property Papers</h3>
+                    </div>
+                    <p>For owned premises</p>
+                </div>
+                <div class="company-type aos-init aos-animate" data-aos="fade-up" data-aos-delay="100">
+                    <div class="include_heading">
+                    <h3>7. Food Safety Plan</h3>
+                    </div>
+                    <p>Your safety management system</p>
+                </div>
+                <div class="company-type aos-init aos-animate" data-aos="fade-up" data-aos-delay="100">
+                    <div class="include_heading">
+                    <h3>8. KYC Proofs</h3>
+                    </div>
+                    <p>Aadhaar/PAN of owners/partners</p>
+                </div>
+
+            </div>
         </div>
 
-        <!-- Catering License Section -->
-        <div class="special-section fade-in mb-3" id="catering-license">
+        <div class="limitations-section fade-in visible">
             <h2 class="section-title">Catering License Information</h2>
             <p>A catering license permits businesses to prepare and serve food at external locations like events, weddings, and corporate functions.</p>
-            
-            <h3 class="subsection-title">Requirements Include:</h3>
-            <ul class="requirements-list">
-                <li>Local business license</li>
-                <li>Food handler's permits for all staff</li>
-                <li>Health inspection of catering facility</li>
-                <li>Food safety and sanitation plan</li>
+            <ul class="limitations-list">
+                <li class="limitation-item">Local business license</li>
+                <li class="limitation-item">Food handler's permits for all staff</li>
+                <li class="limitation-item">Health inspection of catering facility</li>
+                <li class="limitation-item">Food safety and sanitation plan</li>
             </ul>
         </div>
     </div>

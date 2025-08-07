@@ -25,56 +25,145 @@
                 Employee State Insurance (ESI) is a social security scheme introduced by the Government of India in 1948. It is compulsory for all private limited companies in India with 10 or more employees and a minimum monthly salary of Rs. 21,000 to register with ESIC, the statutory body that administers the scheme.
             </p>
         </div>
+    </div>
 
-        <!-- Benefits Section -->
-        <div class="benefits-section fade-in">
-            <h2 class="section-title">Benefits of ESIC Registration</h2>
-            <div class="benefits-grid">
-                <div class="benefit-card">
-                    <div class="benefit-icon">
-                        <i class="fas fa-hospital"></i>
+    <div class="container-fluid mb-5 pb-3">
+        <section class="offer-one style-two">
+            <!-- <div class="offer-one_color"></div> -->
+            <!-- <div class="offer-one_bg-color" data-parallax='{"y" : 120}'></div> -->
+            <div class="auto-container">
+                <div class="row clearfix">
+
+                    <!-- Image Column -->
+                    <div class="offer-one_image-column col-lg-6 col-md-12 col-sm-12">
+                        <div class="offer-one_image-outer">
+                            <div class="offer-one_images_outer">
+                                <!-- Image -->
+                                <div class="offer-one_image active">
+                                    <img src="assets/images/resource/offer-1.jpg" alt="" />
+                                </div>
+                                <!-- Image -->
+                                <div class="offer-one_image two">
+                                    <img src="assets/images/resource/offer-2.jpg" alt="" />
+                                </div>
+                                <!-- Image -->
+                                <div class="offer-one_image three">
+                                    <img src="assets/images/resource/offer-3.jpg" alt="" />
+                                </div>
+                                <!-- Image -->
+                                <div class="offer-one_image four">
+                                    <img src="assets/images/resource/offer-4.jpg" alt="" />
+                                </div>
+                            </div>
+                        </div>
                     </div>
-                    <h3 class="benefit-title">Medical Benefits</h3>
-                    <p class="benefit-description">ESI covers the cost of hospitalization, surgery, and other medical expenses for employees and their family members.</p>
-                </div>
-                <div class="benefit-card">
-                    <div class="benefit-icon">
-                        <i class="fas fa-procedures"></i>
+
+                    <!-- Content Column -->
+                    <div class="offer-one_content-column col-lg-6 col-md-12 col-sm-12">
+                        <div class="offer-one_content-outer">
+                            <!-- Sec Title -->
+                            <div class="sec-title title-anim">
+                                <!-- <div class="sec-title_title">
+                                    what can we offer
+                                    <div class="sec-title_dots">
+                                        <span></span>
+                                        <span></span>
+                                        <span></span>
+                                    </div>
+                                </div> -->
+                                <h2 class="sec-title_heading">Benefits of ESIC Registration</h2>
+                            </div>
+                            <div class="offer-one_titles">
+                                <!-- One -->
+                                <div class="offer-one_title active">
+                                    <div class="benefit_class d-flex align-items-center">
+                                        <div class="benefit-icon">
+                                            <i class="fas fa-hospital"></i>
+                                        </div>
+                                        <h3 class="offer-one_heading"><a href="service-detail.html">Medical Benefits</a></h3>
+                                    </div>
+                                    <p>ESI covers the cost of hospitalization, surgery, and other medical expenses for employees and their family members.</p>
+                                    <a class="offer-one_arrow" href="service-detail.html">
+                                        <img src="assets/images/icons/offer_arrow.svg" alt="" />
+                                    </a>
+                                </div>
+                                <!-- Two -->
+                                <div class="offer-one_title">
+                                    <div class="benefit_class d-flex align-items-center">
+                                        <div class="benefit-icon">
+                                            <i class="fas fa-procedures"></i>
+                                        </div>
+                                        <h3 class="offer-one_heading"><a href="service-detail.html">Old Age Care</a></h3>
+                                    </div>
+                                    <p>ESI provides financial assistance to employees who are unable to work due to old age or disability.</p>
+                                    <a class="offer-one_arrow" href="service-detail.html">
+                                        <img src="assets/images/icons/offer_arrow.svg" alt="" />
+                                    </a>
+                                </div>
+                                <!-- Three -->
+                                <div class="offer-one_title">
+                                    <div class="benefit_class d-flex align-items-center">
+                                        <div class="benefit-icon">
+                                            <i class="fas fa-file-medical"></i>
+                                        </div>
+                                        <h3 class="offer-one_heading"><a href="service-detail.html">Sickness Benefits</a></h3>
+                                    </div>
+                                    <p>ESI pays a daily allowance to employees who are unable to work due to illness.</p>
+                                    <a class="offer-one_arrow" href="service-detail.html">
+                                        <img src="assets/images/icons/offer_arrow.svg" alt="" />
+                                    </a>
+                                </div>
+                                <!-- Four -->
+                                <div class="offer-one_title">
+                                    <div class="benefit_class d-flex align-items-center">
+                                        <div class="benefit-icon">
+                                            <i class="fas fa-baby"></i>
+                                        </div>
+                                        <h3 class="offer-one_heading"><a href="service-detail.html">Maternity Benefits</a></h3>
+                                    </div>
+                                    <p>ESI provides financial assistance to pregnant women and new mothers.</p>
+                                    <a class="offer-one_arrow" href="service-detail.html">
+                                        <img src="assets/images/icons/offer_arrow.svg" alt="" />
+                                    </a>
+                                </div>
+                                <!-- Five -->
+                                <div class="offer-one_title">
+                                    <div class="benefit_class d-flex align-items-center">
+                                        <div class="benefit-icon">
+                                            <i class="fas fa-hand-holding-heart"></i>
+                                        </div>
+                                        <h3 class="offer-one_heading"><a href="service-detail.html">Funeral Expenses</a></h3>
+                                    </div>
+                                    <p>ESI pays the cost of a funeral for employees who die.</p>
+                                    <a class="offer-one_arrow" href="service-detail.html">
+                                        <img src="assets/images/icons/offer_arrow.svg" alt="" />
+                                    </a>
+                                </div>
+                                <!-- Six -->
+                                <div class="offer-one_title">
+                                    <div class="benefit_class d-flex align-items-center">
+                                        <div class="benefit-icon">
+                                            <i class="fas fa-wheelchair"></i>
+                                        </div>
+                                        <h3 class="offer-one_heading"><a href="service-detail.html">Disablement Benefits</a></h3>
+                                    </div>
+
+                                    <p>ESI provides financial assistance to employees who are disabled due to an accident or illness.</p>
+                                    <a class="offer-one_arrow" href="service-detail.html">
+                                        <img src="assets/images/icons/offer_arrow.svg" alt="" />
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
                     </div>
-                    <h3 class="benefit-title">Old Age Care</h3>
-                    <p class="benefit-description">ESI provides financial assistance to employees who are unable to work due to old age or disability.</p>
-                </div>
-                <div class="benefit-card">
-                    <div class="benefit-icon">
-                        <i class="fas fa-file-medical"></i>
-                    </div>
-                    <h3 class="benefit-title">Sickness Benefits</h3>
-                    <p class="benefit-description">ESI pays a daily allowance to employees who are unable to work due to illness.</p>
-                </div>
-                <div class="benefit-card">
-                    <div class="benefit-icon">
-                        <i class="fas fa-baby"></i>
-                    </div>
-                    <h3 class="benefit-title">Maternity Benefits</h3>
-                    <p class="benefit-description">ESI provides financial assistance to pregnant women and new mothers.</p>
-                </div>
-                <div class="benefit-card">
-                    <div class="benefit-icon">
-                        <i class="fas fa-hand-holding-heart"></i>
-                    </div>
-                    <h3 class="benefit-title">Funeral Expenses</h3>
-                    <p class="benefit-description">ESI pays the cost of a funeral for employees who die.</p>
-                </div>
-                <div class="benefit-card">
-                    <div class="benefit-icon">
-                        <i class="fas fa-wheelchair"></i>
-                    </div>
-                    <h3 class="benefit-title">Disablement Benefits</h3>
-                    <p class="benefit-description">ESI provides financial assistance to employees who are disabled due to an accident or illness.</p>
+
                 </div>
             </div>
-        </div>
+        </section>
 
+    </div>
+
+        <div class="container">
         <!-- Documents Section -->
         <div class="steps-section fade-in">
             <h2 class="section-title">Documents Required for ESIC Registration</h2>

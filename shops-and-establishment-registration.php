@@ -31,10 +31,18 @@
         transform: translateY(-3px);
     }
 
-    .document-icon {
+    /* .document-icon {
         margin-right: 15px;
         color: #4a6bff;
         font-size: 18px;
+    } */
+
+    .document-icon {
+        font-size: 25px;
+        background: linear-gradient(45deg, #170efd, #bc14ec);
+        margin-right: 10px;
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
     }
 
     /* Documents Grid Styles */
@@ -133,50 +141,60 @@
             </div>
         </div>
 
-        <!-- Shop & Establishment Documents Section -->
-        <div class="documents-section fade-in" id="shop-documents">
+        <div class="benefits-section fade-in services_benefit visible mb-0">
             <h2 class="section-title">Documents Required for Shop & Establishment Registration</h2>
-            <div class="documents-grid">
-                <div class="document-card">
-                    <div class="document-number">1</div>
-                    <h3 class="document-title">Identity Proof of Applicant</h3>
+            <div class="includes-grid food_license">
+                <div class="company-type aos-init aos-animate" data-aos="fade-up" data-aos-delay="100">
+                    <div class="include_heading">
+                        <h3>1. Identity Proof of Applicant</h3>
+                    </div>
                 </div>
-                <div class="document-card">
-                    <div class="document-number">2</div>
-                    <h3 class="document-title">PAN Card of Applicant</h3>
+                <div class="company-type aos-init aos-animate" data-aos="fade-up" data-aos-delay="100">
+                    <div class="include_heading">
+                    <h3>2. PAN Card of Applicant</h3>
+                    </div>
                 </div>
-                <div class="document-card">
-                    <div class="document-number">3</div>
-                    <h3 class="document-title">Commercial Address Proof</h3>
+                <div class="company-type aos-init aos-animate" data-aos="fade-up" data-aos-delay="100">
+                    <div class="include_heading">
+                    <h3>3. Commercial Address Proof</h3>
+                    </div>
                 </div>
-                <div class="document-card">
-                    <div class="document-number">4</div>
-                    <h3 class="document-title">Other Business Licenses</h3>
+                <div class="company-type aos-init aos-animate" data-aos="fade-up" data-aos-delay="100">
+                    <div class="include_heading">
+                    <h3>4. Other Business Licenses</h3>
+                    </div>
                 </div>
-                <div class="document-card">
-                    <div class="document-number">5</div>
-                    <h3 class="document-title">Fee Payment Challans</h3>
+                <div class="company-type aos-init aos-animate" data-aos="fade-up" data-aos-delay="100">
+                    <div class="include_heading">
+                    <h3>5. Fee Payment Challans</h3>
+                    </div>
                 </div>
-                <div class="document-card">
-                    <div class="document-number">6</div>
-                    <h3 class="document-title">Establishment Postal Address</h3>
+                <div class="company-type aos-init aos-animate" data-aos="fade-up" data-aos-delay="100">
+                    <div class="include_heading">
+                    <h3>6. Establishment Postal Address</h3>
+                    </div>
                 </div>
-                <div class="document-card">
-                    <div class="document-number">7</div>
-                    <h3 class="document-title">Employee Count Details</h3>
+                <div class="company-type aos-init aos-animate" data-aos="fade-up" data-aos-delay="100">
+                    <div class="include_heading">
+                    <h3>7. Employee Count Details</h3>
+                    </div>
                 </div>
-                <div class="document-card">
-                    <div class="document-number">8</div>
-                    <h3 class="document-title">Business/Employer Name</h3>
+                <div class="company-type aos-init aos-animate" data-aos="fade-up" data-aos-delay="100">
+                    <div class="include_heading">
+                    <h3>8. Business/Employer Name</h3>
+                    </div>
                 </div>
-                <div class="document-card">
-                    <div class="document-number">9</div>
-                    <h3 class="document-title">Business Category</h3>
+                <div class="company-type aos-init aos-animate" data-aos="fade-up" data-aos-delay="100">
+                    <div class="include_heading">
+                    <h3>9. Business Category</h3>
+                    </div>
                 </div>
-                <div class="document-card">
-                    <div class="document-number">10</div>
-                    <h3 class="document-title">Business Commencement Date</h3>
+                <div class="company-type aos-init aos-animate" data-aos="fade-up" data-aos-delay="100">
+                    <div class="include_heading">
+                    <h3>10. Business Commencement Date</h3>
+                    </div>
                 </div>
+
             </div>
         </div>
 

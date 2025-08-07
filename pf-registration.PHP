@@ -25,79 +25,223 @@
                 Employees' Provident Fund Organization (EPFO) is a statutory body established under the Employees' Provident Fund and Miscellaneous Provisions Act, 1952. It is responsible for administering the Employees' Provident Fund (EPF), Employees' Pension Scheme (EPS), and Employees' Deposit Linked Insurance (EDLI) schemes.
             </p>
         </div>
+    </div>
 
-        <!-- Benefits Section -->
-        <div class="benefits-section fade-in">
-            <h2 class="section-title">Benefits of PF Registration</h2>
-            <div class="benefits-grid">
-                <div class="benefit-card">
-                    <div class="benefit-icon">
-                        <i class="fas fa-piggy-bank"></i>
+    <!-- Benefits Section -->
+    <div class="container-fluid mb-5 pb-3">
+        <section class="offer-one style-two">
+            <!-- <div class="offer-one_color"></div> -->
+            <!-- <div class="offer-one_bg-color" data-parallax='{"y" : 120}'></div> -->
+            <div class="auto-container">
+                <div class="row clearfix">
+
+                    <!-- Image Column -->
+                    <div class="offer-one_image-column col-lg-6 col-md-12 col-sm-12">
+                        <div class="offer-one_image-outer">
+                            <div class="offer-one_images_outer">
+                                <!-- Image -->
+                                <div class="offer-one_image active">
+                                    <img src="assets/images/resource/offer-1.jpg" alt="" />
+                                </div>
+                                <!-- Image -->
+                                <div class="offer-one_image two">
+                                    <img src="assets/images/resource/offer-2.jpg" alt="" />
+                                </div>
+                                <!-- Image -->
+                                <div class="offer-one_image three">
+                                    <img src="assets/images/resource/offer-3.jpg" alt="" />
+                                </div>
+                                <!-- Image -->
+                                <div class="offer-one_image four">
+                                    <img src="assets/images/resource/offer-4.jpg" alt="" />
+                                </div>
+                            </div>
+                        </div>
                     </div>
-                    <h3 class="benefit-title">Provident Fund</h3>
-                    <p class="benefit-description">The EPFO collects 12% of basic salary and dearness allowance from both employee and employer. The amount can be withdrawn after retirement or other eligible events.</p>
-                </div>
-                <div class="benefit-card">
-                    <div class="benefit-icon">
-                        <i class="fas fa-retirement"></i>
+
+                    <!-- Content Column -->
+                    <div class="offer-one_content-column col-lg-6 col-md-12 col-sm-12">
+                        <div class="offer-one_content-outer">
+                            <!-- Sec Title -->
+                            <div class="sec-title title-anim">
+                                <!-- <div class="sec-title_title">
+                                    what can we offer
+                                    <div class="sec-title_dots">
+                                        <span></span>
+                                        <span></span>
+                                        <span></span>
+                                    </div>
+                                </div> -->
+                                <h2 class="sec-title_heading">Benefits of PF Registration</h2>
+                            </div>
+                            <div class="offer-one_titles">
+                                <!-- One -->
+                                <div class="offer-one_title active">
+                                    <div class="benefit_class d-flex align-items-center">
+                                        <div class="benefit-icon">
+                                            <i class="fas fa-piggy-bank"></i>
+                                        </div>
+                                        <h3 class="offer-one_heading"><a href="service-detail.html">Provident Fund</a></h3>
+                                    </div>
+                                    <p>The EPFO collects 12% of basic salary and dearness allowance from both employee and employer.
+                                        The amount can be withdrawn after retirement or other eligible events.</p>
+                                    <a class="offer-one_arrow" href="service-detail.html">
+                                        <img src="assets/images/icons/offer_arrow.svg" alt="" />
+                                    </a>
+                                </div>
+                                <!-- Two -->
+                                <div class="offer-one_title">
+                                    <div class="benefit_class d-flex align-items-center">
+                                        <div class="benefit-icon">
+                                            <i class="fas fa-retirement"></i>
+                                        </div>
+                                        <h3 class="offer-one_heading"><a href="service-detail.html">Pension Scheme</a></h3>
+                                    </div>
+                                    <p>Provides pension after retirement or in case of death, calculated based on salary and years of service.</p>
+                                    <a class="offer-one_arrow" href="service-detail.html">
+                                        <img src="assets/images/icons/offer_arrow.svg" alt="" />
+                                    </a>
+                                </div>
+                                <!-- Three -->
+                                <div class="offer-one_title">
+                                    <div class="benefit_class d-flex align-items-center">
+                                        <div class="benefit-icon">
+                                            <i class="fas fa-percentage"></i>
+                                        </div>
+                                        <h3 class="offer-one_heading"><a href="service-detail.html">Interest Earnings</a></h3>
+                                    </div>
+                                    <p>EPFO pays government-declared interest rates on provident fund and pension contributions annually.</p>
+                                    <a class="offer-one_arrow" href="service-detail.html">
+                                        <img src="assets/images/icons/offer_arrow.svg" alt="" />
+                                    </a>
+                                </div>
+                                <!-- Four -->
+                                <div class="offer-one_title">
+                                    <div class="benefit_class d-flex align-items-center">
+                                        <div class="benefit-icon">
+                                            <i class="fas fa-hospital"></i>
+                                        </div>
+                                        <h3 class="offer-one_heading"><a href="service-detail.html">Medical Benefits</a></h3>
+                                    </div>
+                                    <p>Covers hospitalization, surgery and other medical expenses for members and their families.</p>
+                                    <a class="offer-one_arrow" href="service-detail.html">
+                                        <img src="assets/images/icons/offer_arrow.svg" alt="" />
+                                    </a>
+                                </div>
+                                <!-- Five -->
+                                <div class="offer-one_title">
+                                    <div class="benefit_class d-flex align-items-center">
+                                        <div class="benefit-icon">
+                                            <i class="fas fa-baby"></i>
+                                        </div>
+                                        <h3 class="offer-one_heading"><a href="service-detail.html">Maternity Benefits</a></h3>
+                                    </div>
+                                    <p>Provides leave, medical expenses and cash assistance to female employees.</p>
+                                    <a class="offer-one_arrow" href="service-detail.html">
+                                        <img src="assets/images/icons/offer_arrow.svg" alt="" />
+                                    </a>
+                                </div>
+                                <!-- Six -->
+                                <div class="offer-one_title">
+                                    <div class="benefit_class d-flex align-items-center">
+                                        <div class="benefit-icon">
+                                            <i class="fas fa-umbrella"></i>
+                                        </div>
+                                        <h3 class="offer-one_heading"><a href="service-detail.html">Death Benefits</a></h3>
+                                    </div>
+
+                                    <p>Provides lump sum amount and monthly pension to family members of deceased members.</p>
+                                    <a class="offer-one_arrow" href="service-detail.html">
+                                        <img src="assets/images/icons/offer_arrow.svg" alt="" />
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
                     </div>
-                    <h3 class="benefit-title">Pension Scheme</h3>
-                    <p class="benefit-description">Provides pension after retirement or in case of death, calculated based on salary and years of service.</p>
-                </div>
-                <div class="benefit-card">
-                    <div class="benefit-icon">
-                        <i class="fas fa-percentage"></i>
-                    </div>
-                    <h3 class="benefit-title">Interest Earnings</h3>
-                    <p class="benefit-description">EPFO pays government-declared interest rates on provident fund and pension contributions annually.</p>
-                </div>
-                <div class="benefit-card">
-                    <div class="benefit-icon">
-                        <i class="fas fa-hospital"></i>
-                    </div>
-                    <h3 class="benefit-title">Medical Benefits</h3>
-                    <p class="benefit-description">Covers hospitalization, surgery and other medical expenses for members and their families.</p>
-                </div>
-                <div class="benefit-card">
-                    <div class="benefit-icon">
-                        <i class="fas fa-baby"></i>
-                    </div>
-                    <h3 class="benefit-title">Maternity Benefits</h3>
-                    <p class="benefit-description">Provides leave, medical expenses and cash assistance to female employees.</p>
-                </div>
-                <div class="benefit-card">
-                    <div class="benefit-icon">
-                        <i class="fas fa-umbrella"></i>
-                    </div>
-                    <h3 class="benefit-title">Death Benefits</h3>
-                    <p class="benefit-description">Provides lump sum amount and monthly pension to family members of deceased members.</p>
+
                 </div>
             </div>
-        </div>
+        </section>
 
-        <!-- Steps Section -->
-        <div class="steps-section fade-in">
+    </div>
+
+    <div class="container">
+
+        <div class="container">
             <h2 class="section-title">PF Online Filing Procedure</h2>
-            <div class="steps-container">
-                <div class="step-card">
-                    <div class="step-number">1</div>
-                    <h3 class="step-title">Employer Registration</h3>
-                    <p class="step-description">Mandatory for employers with 20+ employees. Can be completed online or offline.</p>
+            <div class="process-one__top">
+                <div class="process-one__shape-2">
+                    <img src="assets/images/main-slider/process_line.png" alt="">
                 </div>
-                <div class="step-card">
-                    <div class="step-number">2</div>
-                    <h3 class="step-title">Monthly Contribution</h3>
-                    <p class="step-description">12% of basic salary + DA from both employer and employee. Can be filed online/offline.</p>
-                </div>
-                <div class="step-card">
-                    <div class="step-number">3</div>
-                    <h3 class="step-title">Exit Claim</h3>
-                    <p class="step-description">For employees who retire, resign or are terminated. Can be filed online/offline.</p>
-                </div>
-                <div class="step-card">
-                    <div class="step-number">4</div>
-                    <h3 class="step-title">Death Claim</h3>
-                    <p class="step-description">Nominee can apply for death claim when employee dies in service. Online/offline filing available.</p>
+                <div class="row">
+                    <!--Process One Single Start-->
+                    <div class="col-xl-3 col-lg-6 col-md-6">
+                        <div class="process-one__single process-one__single--one">
+                            <div class="process-one__icon-box">
+                                <div class="process-one__count-box"></div>
+                                <div class="process-one__icon">
+                                    <div class="step-number">1</div>
+                                </div>
+                            </div>
+                            <div class="process-one__content">
+                                <h4 class="process-one__title">Employer Registration</h4>
+                                <p class="process-one__text">Mandatory for employers with 20+ employees. Can be completed online or offline.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <!--Process One Single End-->
+                    <!--Process One Single Start-->
+                    <div class="col-xl-3 col-lg-6 col-md-6">
+                        <div class="process-one__single process-one__single--two">
+                            <div class="process-one__icon-box">
+                                <div class="process-one__count-box"></div>
+                                <div class="process-one__icon">
+                                    <div class="step-number">2</div>
+                                </div>
+                            </div>
+                            <div class="process-one__content">
+                                <h4 class="process-one__title">Monthly Contribution</h4>
+                                <p class="process-one__text">12% of basic salary + DA from both employer and employee. Can be filed online/offline.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <!--Process One Single End-->
+                    <!--Process One Single Start-->
+                    <div class="col-xl-3 col-lg-6 col-md-6">
+                        <div class="process-one__single process-one__single--three">
+                            <div class="process-one__icon-box">
+                                <div class="process-one__count-box"></div>
+                                <div class="process-one__icon">
+                                    <div class="step-number">3</div>
+                                </div>
+                            </div>
+                            <div class="process-one__content">
+                                <h4 class="process-one__title">Exit Claim</h4>
+                                <p class="process-one__text">For employees who retire, resign or are terminated. Can be filed online/offline.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <!--Process One Single End-->
+                    <!--Process One Single Start-->
+                    <div class="col-xl-3 col-lg-6 col-md-6">
+                        <div class="process-one__single process-one__single--four">
+                            <div class="process-one__icon-box">
+                                <div class="process-one__count-box"></div>
+                                <div class="process-one__icon">
+                                    <div class="step-number">4</div>
+                                </div>
+                            </div>
+                            <div class="process-one__content">
+                                <h4 class="process-one__title">Death Claim</h4>
+                                <p class="process-one__text">Nominee can apply for death claim when employee dies in service. Online/offline filing available.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <!--Process One Single End-->
                 </div>
             </div>
         </div>

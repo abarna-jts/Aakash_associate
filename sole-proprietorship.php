@@ -4,6 +4,12 @@
 <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
 <link href="assets/css/services.css" rel="stylesheet">
 
+<style>
+    .include-item p {
+        padding-left: 10px;
+    }
+</style>
+
 <!-- <section class="page-title">
     <div class="page-title_bg-image" style="background-image:url(assets/images/background/3.jpg)"></div>
     <div class="page-title_shape-one" style="background-image:url(assets/images/background/page-title-1.png)"></div>
@@ -85,63 +91,63 @@
             <section id="includes" class="section fade-in-up">
                 <h2>OPC Registration Includes</h2>
                 <div class="includes-grid">
-                    <div class="include-item" data-aos="fade-up" data-aos-delay="100">
+                    <div class="include-item d-flex align-items-center" data-aos="fade-up" data-aos-delay="100">
                         <div class="include-icon">
                             <img src="assets/images/icons/list_icon.png" alt="">
                         </div>
                         <p>Name approval</p>
                     </div>
 
-                    <div class="include-item" data-aos="fade-up" data-aos-delay="150">
+                    <div class="include-item d-flex align-items-center" data-aos="fade-up" data-aos-delay="150">
                         <div class="include-icon">
                             <img src="assets/images/icons/list_icon.png" alt="">
                         </div>
                         <p>Digital Signature Certificate (DSC) token for director/promoter</p>
                     </div>
 
-                    <div class="include-item" data-aos="fade-up" data-aos-delay="200">
+                    <div class="include-item d-flex align-items-center" data-aos="fade-up" data-aos-delay="200">
                         <div class="include-icon">
                             <img src="assets/images/icons/list_icon.png" alt="">
                         </div>
                         <p>Director Identification Number (DIN)</p>
                     </div>
 
-                    <div class="include-item" data-aos="fade-up" data-aos-delay="250">
+                    <div class="include-item d-flex align-items-center" data-aos="fade-up" data-aos-delay="250">
                         <div class="include-icon">
                             <img src="assets/images/icons/list_icon.png" alt="">
                         </div>
                         <p>Certificate of Incorporation</p>
                     </div>
 
-                    <div class="include-item" data-aos="fade-up" data-aos-delay="300">
+                    <div class="include-item d-flex align-items-center" data-aos="fade-up" data-aos-delay="300">
                         <div class="include-icon">
                             <img src="assets/images/icons/list_icon.png" alt="">
                         </div>
                         <p>Memorandum and Articles of Association</p>
                     </div>
 
-                    <div class="include-item" data-aos="fade-up" data-aos-delay="350">
+                    <div class="include-item d-flex align-items-center" data-aos="fade-up" data-aos-delay="350">
                         <div class="include-icon">
                             <img src="assets/images/icons/list_icon.png" alt="">
                         </div>
                         <p>Company e-PAN and TAN</p>
                     </div>
 
-                    <div class="include-item" data-aos="fade-up" data-aos-delay="400">
+                    <div class="include-item d-flex align-items-center" data-aos="fade-up" data-aos-delay="400">
                         <div class="include-icon">
                             <img src="assets/images/icons/list_icon.png" alt="">
                         </div>
                         <p>GST Registration</p>
                     </div>
 
-                    <div class="include-item" data-aos="fade-up" data-aos-delay="450">
+                    <div class="include-item d-flex align-items-center" data-aos="fade-up" data-aos-delay="450">
                         <div class="include-icon">
                             <img src="assets/images/icons/list_icon.png" alt="">
                         </div>
                         <p>Establishment ESI & EPF</p>
                     </div>
 
-                    <div class="include-item" data-aos="fade-up" data-aos-delay="500">
+                    <div class="include-item d-flex align-items-center" data-aos="fade-up" data-aos-delay="500">
                         <div class="include-icon">
                             <img src="assets/images/icons/list_icon.png" alt="">
                         </div>
@@ -192,28 +198,28 @@
             <section id="concerns" class="section fade-in-up">
                 <h2>OPC Registration Concerns</h2>
                 <div class="includes-grid">
-                    <div class="include-item" data-aos="fade-up" data-aos-delay="100">
+                    <div class="include-item d-flex align-items-center" data-aos="fade-up" data-aos-delay="100">
                         <div class="include-icon">
                             <img src="assets/images/icons/list_icon.png" alt="">
                         </div>
                         <p>Only Indian citizens and non-resident Indians residing in India at least 120 days in the preceding financial year can be a member or nominee of an OPC.</p>
                     </div>
 
-                    <div class="include-item" data-aos="fade-up" data-aos-delay="150">
+                    <div class="include-item d-flex align-items-center" data-aos="fade-up" data-aos-delay="150">
                         <div class="include-icon">
                             <img src="assets/images/icons/list_icon.png" alt="">
                         </div>
                         <p>Foreign individuals cannot set up an OPC.</p>
                     </div>
 
-                    <div class="include-item" data-aos="fade-up" data-aos-delay="200">
+                    <div class="include-item d-flex align-items-center" data-aos="fade-up" data-aos-delay="200">
                         <div class="include-icon">
                             <img src="assets/images/icons/list_icon.png" alt="">
                         </div>
                         <p>An authorized capital of INR 1 lakh is required, but there is no mandatory requirement for paid-up capital.</p>
                     </div>
 
-                    <div class="include-item" data-aos="fade-up" data-aos-delay="250">
+                    <div class="include-item d-flex align-items-center" data-aos="fade-up" data-aos-delay="250">
                         <div class="include-icon">
                             <img src="assets/images/icons/list_icon.png" alt="">
                         </div>

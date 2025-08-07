@@ -166,34 +166,87 @@
     </div>
     <!-- Benefits Section -->
 
+    <div class="container">
+        <div class="process-one__top">
+            <div class="process-one__shape-2">
+                <img src="assets/images/main-slider/process_line.png" alt="">
+            </div>
+            <div class="row">
+                <!--Process One Single Start-->
+                <div class="col-xl-3 col-lg-6 col-md-6">
+                    <div class="process-one__single process-one__single--one">
+                        <div class="process-one__icon-box">
+                            <div class="process-one__count-box"></div>
+                            <div class="process-one__icon">
+                                <div class="step-number">1</div>
+                            </div>
+                        </div>
+                        <div class="process-one__content">
+                            <h4 class="process-one__title">Applicant KYC Details</h4>
+                            <p class="process-one__text">Use your individual Aadhaar number to initiate the process.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <!--Process One Single End-->
+                <!--Process One Single Start-->
+                <div class="col-xl-3 col-lg-6 col-md-6">
+                    <div class="process-one__single process-one__single--two">
+                        <div class="process-one__icon-box">
+                            <div class="process-one__count-box"></div>
+                            <div class="process-one__icon">
+                                <div class="step-number">2</div>
+                            </div>
+                        </div>
+                        <div class="process-one__content">
+                            <h4 class="process-one__title">Verify PAN & Aadhaar</h4>
+                            <p class="process-one__text">Both of your Aadhaar number is verified, your Income tax PAN number will be validated.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <!--Process One Single End-->
+                <!--Process One Single Start-->
+                <div class="col-xl-3 col-lg-6 col-md-6">
+                    <div class="process-one__single process-one__single--three">
+                        <div class="process-one__icon-box">
+                            <div class="process-one__count-box"></div>
+                            <div class="process-one__icon">
+                                <div class="step-number">3</div>
+                            </div>
+                        </div>
+                        <div class="process-one__content">
+                            <h4 class="process-one__title">File Application</h4>
+                            <p class="process-one__text">Fill out the online application form and submitting the same, you will be assigned an Udyam number.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <!--Process One Single End-->
+                <!--Process One Single Start-->
+                <div class="col-xl-3 col-lg-6 col-md-6">
+                    <div class="process-one__single process-one__single--four">
+                        <div class="process-one__icon-box">
+                            <div class="process-one__count-box"></div>
+                            <div class="process-one__icon">
+                                <div class="step-number">4</div>
+                            </div>
+                        </div>
+                        <div class="process-one__content">
+                            <h4 class="process-one__title">Approval Certificate</h4>
+                            <p class="process-one__text">Use your Udyam number to generate your Udyam certificate.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <!--Process One Single End-->
+            </div>
+        </div>
+    </div>
+    
 
     <!-- Steps Section -->
     <div class="container">
-        <div class="steps-section fade-in">
-            <h2 class="section-title">MSME/Udyam Registration Online Process</h2>
-            <div class="steps-container">
-                <div class="step-card">
-                    <div class="step-number">1</div>
-                    <h3 class="step-title">Applicant KYC Details</h3>
-                    <p class="step-description">Use your individual Aadhaar number to initiate the process.</p>
-                </div>
-                <div class="step-card">
-                    <div class="step-number">2</div>
-                    <h3 class="step-title">Verify PAN & Aadhaar</h3>
-                    <p class="step-description">Both of your Aadhaar number is verified, your Income tax PAN number will be validated.</p>
-                </div>
-                <div class="step-card">
-                    <div class="step-number">3</div>
-                    <h3 class="step-title">File Application</h3>
-                    <p class="step-description">Fill out the online application form and submitting the same, you will be assigned an Udyam number.</p>
-                </div>
-                <div class="step-card">
-                    <div class="step-number">4</div>
-                    <h3 class="step-title">Approval Certificate</h3>
-                    <p class="step-description">Use your Udyam number to generate your Udyam certificate.</p>
-                </div>
-            </div>
-        </div>
         <!-- Limitations Section -->
         <div class="limitations-section fade-in">
             <h2 class="section-title">Individual Aadhaar Holder Limitations</h2>
