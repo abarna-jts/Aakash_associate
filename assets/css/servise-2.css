@@ -746,16 +746,16 @@
             transform: rotate(359deg);
         }
 
-        .food_license .company-type{
+        .food_license .company-type {
             display: block;
         }
 
-        .food_license .include_heading{
+        .food_license .include_heading {
             display: flex;
             align-items: center;
         }
 
-        .food_license .company-type{
+        .food_license .company-type {
             padding: 20px 16px 11px 44px;
         }
 
@@ -883,7 +883,7 @@
             margin-bottom: 0.5rem;
         }
 
-        .profile-info span{
+        .profile-info span {
             text-align: justify;
         }
 
@@ -952,12 +952,20 @@
             transform: translateY(0);
         }
 
-        .IEC_process .process_width{
+        .IEC_process .process_width {
             width: 19% !important;
         }
-        .charitable_company{
+
+        .charitable_company {
             padding: 20px !important;
         }
-        .document-item span{
+
+        .document-item span {
             font-size: 16px;
+        }
+
+        @media(max-width:1300px) and (min-width:1180px) {
+            .process_steps .section-title::after {
+                left: 46%;
+            }
         }

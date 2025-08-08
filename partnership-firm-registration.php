@@ -77,15 +77,20 @@
             <!-- Includes Section -->
             <section id="includes" class="section fade-in-up">
                 <h2>Our partnership firm registration service includes:</h2>
-                <div class="includes-cont">
-                    <div class="include-item" data-aos="fade-up" data-aos-delay="100">
-                        <i class="fas fa-file-contract"></i>
-                        <span>Partnership Deed</span>
+                <div class="includes-cont d-flex">
+                    <div class="col-md-3 mx-2">
+                        <div class="include-item" data-aos="fade-up" data-aos-delay="100">
+                            <i class="fas fa-file-contract px-2"></i>
+                            <span>Partnership Deed</span>
+                        </div>
                     </div>
-                    <div class="include-item" data-aos="fade-up" data-aos-delay="150">
-                        <i class="fas fa-address-card"></i>
-                        <span>PAN</span>
+                    <div class="col-md-3 mx-2">
+                        <div class="include-item" data-aos="fade-up" data-aos-delay="150">
+                            <i class="fas fa-address-card px-2"></i>
+                            <span>PAN</span>
+                        </div>
                     </div>
+
                 </div>
             </section>
 

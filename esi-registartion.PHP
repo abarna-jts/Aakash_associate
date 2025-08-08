@@ -33,26 +33,33 @@
             <!-- <div class="offer-one_bg-color" data-parallax='{"y" : 120}'></div> -->
             <div class="auto-container">
                 <div class="row clearfix">
-
                     <!-- Image Column -->
                     <div class="offer-one_image-column col-lg-6 col-md-12 col-sm-12">
                         <div class="offer-one_image-outer">
                             <div class="offer-one_images_outer">
                                 <!-- Image -->
                                 <div class="offer-one_image active">
-                                    <img src="assets/images/resource/offer-1.jpg" alt="" />
+                                    <img src="assets/images/resource/img-1.png" alt="" />
                                 </div>
                                 <!-- Image -->
                                 <div class="offer-one_image two">
-                                    <img src="assets/images/resource/offer-2.jpg" alt="" />
+                                    <img src="assets/images/resource/img-2.png" alt="" />
                                 </div>
                                 <!-- Image -->
                                 <div class="offer-one_image three">
-                                    <img src="assets/images/resource/offer-3.jpg" alt="" />
+                                    <img src="assets/images/resource/img-3.png" alt="" />
                                 </div>
                                 <!-- Image -->
                                 <div class="offer-one_image four">
-                                    <img src="assets/images/resource/offer-4.jpg" alt="" />
+                                    <img src="assets/images/resource/img-4.png" alt="" />
+                                </div>
+
+                                <div class="offer-one_image five">
+                                    <img src="assets/images/resource/img-5.png" alt="" />
+                                </div>
+
+                                <div class="offer-one_image six">
+                                    <img src="assets/images/resource/img-6.png" alt="" />
                                 </div>
                             </div>
                         </div>
@@ -163,7 +170,7 @@
 
     </div>
 
-        <div class="container">
+    <div class="container">
         <!-- Documents Section -->
         <div class="steps-section fade-in">
             <h2 class="section-title">Documents Required for ESIC Registration</h2>

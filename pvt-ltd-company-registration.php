@@ -67,43 +67,43 @@
             <section id="includes" class="section fade-in-up">
                 <h2>Private Company Registration Includes</h2>
                 <div class="company-types">
-                    <div class="company-type" data-aos="fade-up" data-aos-delay="100">
+                    <div class="company-type d-flex" data-aos="fade-up" data-aos-delay="100">
                         <div class="include-icon">
                             <img src="assets/images/icons/list_icon.png" alt="">
                         </div>
                         <h3>Digital signature for two directors</h3>
                     </div>
-                    <div class="company-type" data-aos="fade-up" data-aos-delay="150">
+                    <div class="company-type d-flex" data-aos="fade-up" data-aos-delay="150">
                         <div class="include-icon">
                             <img src="assets/images/icons/list_icon.png" alt="">
                         </div>
                         <h3>DIN for two directors</h3>
                     </div>
-                    <div class="company-type" data-aos="fade-up" data-aos-delay="200">
+                    <div class="company-type d-flex" data-aos="fade-up" data-aos-delay="200">
                         <div class="include-icon">
                             <img src="assets/images/icons/list_icon.png" alt="">
                         </div>
                         <h3>Certificate of incorporation</h3>
                     </div>
-                    <div class="company-type" data-aos="fade-up" data-aos-delay="250">
+                    <div class="company-type d-flex" data-aos="fade-up" data-aos-delay="250">
                         <div class="include-icon">
                             <img src="assets/images/icons/list_icon.png" alt="">
                         </div>
                         <h3>Memorandum and articles of association</h3>
                     </div>
-                    <div class="company-type" data-aos="fade-up" data-aos-delay="300">
+                    <div class="company-type d-flex" data-aos="fade-up" data-aos-delay="300">
                         <div class="include-icon">
                             <img src="assets/images/icons/list_icon.png" alt="">
                         </div>
                         <h3>Company e-PAN, TAN</h3>
                     </div>
-                    <div class="company-type" data-aos="fade-up" data-aos-delay="350">
+                    <div class="company-type d-flex" data-aos="fade-up" data-aos-delay="350">
                         <div class="include-icon">
                             <img src="assets/images/icons/list_icon.png" alt="">
                         </div>
                         <h3>GST registration</h3>
                     </div>
-                    <div class="company-type" data-aos="fade-up" data-aos-delay="400">
+                    <div class="company-type d-flex" data-aos="fade-up" data-aos-delay="400">
                         <div class="include-icon">
                             <img src="assets/images/icons/list_icon.png" alt="">
                         </div>

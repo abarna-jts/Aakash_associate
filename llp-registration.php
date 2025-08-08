@@ -67,43 +67,43 @@
             <section id="includes" class="section fade-in-up">
                 <h2>LLP registration includes</h2>
                 <div class="company-types">
-                    <div class="company-type" data-aos="fade-up" data-aos-delay="100">
+                    <div class="company-type d-flex" data-aos="fade-up" data-aos-delay="100">
                         <div class="include-icon">
                             <img src="assets/images/icons/list_icon.png" alt="">
                         </div>
                         <h3>Name Approval</h3>
                     </div>
-                    <div class="company-type" data-aos="fade-up" data-aos-delay="150">
+                    <div class="company-type d-flex" data-aos="fade-up" data-aos-delay="150">
                         <div class="include-icon">
                             <img src="assets/images/icons/list_icon.png" alt="">
                         </div>
                         <h3>Digital Signature for two designated partners</h3>
                     </div>
-                    <div class="company-type" data-aos="fade-up" data-aos-delay="200">
+                    <div class="company-type d-flex" data-aos="fade-up" data-aos-delay="200">
                         <div class="include-icon">
                             <img src="assets/images/icons/list_icon.png" alt="">
                         </div>
                         <h3>DIN/DPIN for two partners</h3>
                     </div>
-                    <div class="company-type" data-aos="fade-up" data-aos-delay="250">
+                    <div class="company-type d-flex" data-aos="fade-up" data-aos-delay="250">
                         <div class="include-icon">
                             <img src="assets/images/icons/list_icon.png" alt="">
                         </div>
                         <h3>Certificate of Incorporation</h3>
                     </div>
-                    <div class="company-type" data-aos="fade-up" data-aos-delay="300">
+                    <div class="company-type d-flex" data-aos="fade-up" data-aos-delay="300">
                         <div class="include-icon">
                             <img src="assets/images/icons/list_icon.png" alt="">
                         </div>
                         <h3>LLP Agreement</h3>
                     </div>
-                    <div class="company-type" data-aos="fade-up" data-aos-delay="350">
+                    <div class="company-type d-flex" data-aos="fade-up" data-aos-delay="350">
                         <div class="include-icon">
                             <img src="assets/images/icons/list_icon.png" alt="">
                         </div>
                         <h3>PAN and TAN for LLP</h3>
                     </div>
-                    <div class="company-type" data-aos="fade-up" data-aos-delay="400">
+                    <div class="company-type d-flex" data-aos="fade-up" data-aos-delay="400">
                         <div class="include-icon">
                             <img src="assets/images/icons/list_icon.png" alt="">
                         </div>

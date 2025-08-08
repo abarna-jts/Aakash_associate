@@ -39,19 +39,27 @@
                             <div class="offer-one_images_outer">
                                 <!-- Image -->
                                 <div class="offer-one_image active">
-                                    <img src="assets/images/resource/offer-1.jpg" alt="" />
+                                    <img src="assets/images/resource/img-1.png" alt="" />
                                 </div>
                                 <!-- Image -->
                                 <div class="offer-one_image two">
-                                    <img src="assets/images/resource/offer-2.jpg" alt="" />
+                                    <img src="assets/images/resource/img-2.png" alt="" />
                                 </div>
                                 <!-- Image -->
                                 <div class="offer-one_image three">
-                                    <img src="assets/images/resource/offer-3.jpg" alt="" />
+                                    <img src="assets/images/resource/img-3.png" alt="" />
                                 </div>
                                 <!-- Image -->
                                 <div class="offer-one_image four">
-                                    <img src="assets/images/resource/offer-4.jpg" alt="" />
+                                    <img src="assets/images/resource/img-4.png" alt="" />
+                                </div>
+
+                                <div class="offer-one_image five">
+                                    <img src="assets/images/resource/img-5.png" alt="" />
+                                </div>
+
+                                <div class="offer-one_image six">
+                                    <img src="assets/images/resource/img-6.png" alt="" />
                                 </div>
                             </div>
                         </div>
@@ -166,7 +174,11 @@
     </div>
     <!-- Benefits Section -->
 
-    <div class="container">
+    <div class="container process_steps">
+        <div class="row">
+            <h2 class="section-title text-center">MSME/Udyam Registration Online Process</h2>
+        </div>
+        
         <div class="process-one__top">
             <div class="process-one__shape-2">
                 <img src="assets/images/main-slider/process_line.png" alt="">

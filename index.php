@@ -8,14 +8,25 @@
 
 			<!-- Slide -->
 			<div class="swiper-slide">
-				<div class="slider-one_image-layer" style="background-image:url(./assets/images/main-slider/1.jpg)"></div>
+				<div class="slider-one_image-layer" style="background-image:url(assets/images/main-slider/1.jpg)"></div>
 				<div class="slider-one_pattern" style="background-image:url(assets/images/main-slider/vector-1.png)"></div>
 				<div class="auto-container">
 					<!-- Content Column -->
 					<div class="slider-one_content">
 						<div class="slider-one_content-inner">
-							<!-- <div class="slider-one_title">unleash digital potential</div> -->
-							<h1 class="slider-one_heading">Start your<span>Entrepreneurial journey</span> with Aanoor</h1>
+							<div class="slider-one_title">unleash digital potential</div>
+							<h1 class="slider-one_heading">Delivering tech <span>solutions</span> for your startups</h1>
+							<div class="slider-one_button d-flex align-items-center flex-wrap">
+								<a href="about.html" class="theme-btn btn-style-two">
+									<span class="btn-wrap">
+										<span class="text-one">Work With Us</span>
+										<span class="text-two">Work With Us</span>
+									</span>
+								</a>
+								<div class="slider-one_video">
+									<a href="https://www.youtube.com/watch?v=kxPCFljwJws" class="lightbox-video play-box"><span class="fa fa-play"></span></a>
+								</div>
+							</div>
 							<div class="slider-one_arrow" style="background-image:url(assets/images/main-slider/vector-2.png)"></div>
 						</div>
 					</div>
@@ -30,19 +41,19 @@
 					<!-- Content Column -->
 					<div class="slider-one_content">
 						<div class="slider-one_content-inner">
-							<!-- <div class="slider-one_title">unleash digital potential</div> -->
+							<div class="slider-one_title">unleash digital potential</div>
 							<h1 class="slider-one_heading">Delivering tech <span>solutions</span> for your startups</h1>
-							<!-- <div class="slider-one_button d-flex align-items-center flex-wrap">
-									<a href="about.html" class="theme-btn btn-style-two">
-										<span class="btn-wrap">
-											<span class="text-one">Work With Us</span>
-											<span class="text-two">Work With Us</span>
-										</span>
-									</a>
-									<div class="slider-one_video">
-										<a href="https://www.youtube.com/watch?v=kxPCFljwJws" class="lightbox-video play-box"><span class="fa fa-play"></span></a>
-									</div>
-								</div> -->
+							<div class="slider-one_button d-flex align-items-center flex-wrap">
+								<a href="about.html" class="theme-btn btn-style-two">
+									<span class="btn-wrap">
+										<span class="text-one">Work With Us</span>
+										<span class="text-two">Work With Us</span>
+									</span>
+								</a>
+								<div class="slider-one_video">
+									<a href="https://www.youtube.com/watch?v=kxPCFljwJws" class="lightbox-video play-box"><span class="fa fa-play"></span></a>
+								</div>
+							</div>
 							<div class="slider-one_arrow" style="background-image:url(assets/images/main-slider/vector-2.png)"></div>
 						</div>
 					</div>
@@ -57,10 +68,20 @@
 					<!-- Content Column -->
 					<div class="slider-one_content">
 						<div class="slider-one_content-inner">
-							<!-- <div class="slider-one_title">unleash digital potential</div> -->
+							<div class="slider-one_title">unleash digital potential</div>
 							<h1 class="slider-one_heading">Delivering tech <span>solutions</span> for your startups</h1>
-
-							<div class="slider-one_arrow" style="background-image:url(assets/images/main-slider/vector-2.png)"></div>
+							<div class="slider-one_button d-flex align-items-center flex-wrap">
+								<a href="about.html" class="theme-btn btn-style-two">
+									<span class="btn-wrap">
+										<span class="text-one">Work With Us</span>
+										<span class="text-two">Work With Us</span>
+									</span>
+								</a>
+								<div class="slider-one_video">
+									<a href="https://www.youtube.com/watch?v=kxPCFljwJws" class="lightbox-video play-box"><span class="fa fa-play"></span></a>
+								</div>
+							</div>
+							<div class="slider-one_arrow" style="background-image:url(assets/images/main-slider/vector-2.html)"></div>
 						</div>
 					</div>
 				</div>
@@ -74,8 +95,9 @@
 	</div>
 	<!-- Slider One Socials -->
 	<div class="slider-one_socials">
-		<a href="https://www.facebook.com/people/Aakash-Associates/61573688305944/?_rdr">facebook</a>
-		<a href="https://www.instagram.com/aakash.associates/">instagram</a>
+		<a href="#">facebook</a>
+		<a href="#">instagram</a>
+		<a href="#">twitter</a>
 	</div>
 
 	<!-- Slider One Options -->
@@ -106,20 +128,21 @@
 </section>
 <!-- End Main Slider Section -->
 <script>
-  var swiper = new Swiper(".main-slider", {
-    loop: true,
-    autoplay: {
-      delay: 4000,
-    },
-    pagination: {
-      el: ".slider-one_pagination",
-      clickable: true,
-    },
-    navigation: {
-      nextEl: ".swiper-button-next",
-      prevEl: ".swiper-button-prev",
-    }
-  });
+	var swiper = new Swiper(".main-slider", {
+		loop: false,
+		autoplay: {
+			enabled: false,
+			delay: 4000,
+		},
+		pagination: {
+			el: ".slider-one_pagination",
+			clickable: true,
+		},
+		navigation: {
+			nextEl: ".swiper-button-next",
+			prevEl: ".swiper-button-prev",
+		}
+	});
 </script>
 
 
@@ -183,7 +206,7 @@
 <!-- End Clients One -->
 
 <!-- Our Services One -->
-<section class="process-one">
+<section class="process-one counter_step_class">
 	<div class="auto-container">
 		<!-- Sec Title -->
 		<div class="sec-title">
@@ -223,7 +246,7 @@
 			<div class="step-block_one col-xl-3 col-lg-6 col-md-6 col-sm-12">
 				<div class="step-block_one-inner">
 					<div class="step-block_one-bg" style="background-image:url(assets/images/background/pattern-5.png)"></div>
-					<div class="step-block_one-number"><span>03</span>Step</div>
+					<div class="step-block_one-number"><span>03</span></div>
 					<h4 class="step-block_one-heading">Registration & Liaison Works</h4>
 					<div class="step-block_one-text">18 Services available</div>
 				</div>
@@ -233,7 +256,7 @@
 			<div class="step-block_one col-xl-3 col-lg-6 col-md-6 col-sm-12">
 				<div class="step-block_one-inner">
 					<div class="step-block_one-bg" style="background-image:url(assets/images/background/pattern-5.png)"></div>
-					<div class="step-block_one-number"><span>04</span>Step</div>
+					<div class="step-block_one-number"><span>04</span></div>
 					<h4 class="step-block_one-heading">Certification & SEC Audits</h4>
 					<div class="step-block_one-text">7 Services available</div>
 				</div>
@@ -341,282 +364,198 @@
 	</div>
 </section>
 <!-- End Achieve One -->
- <!-- Testimonils -->
-  <section class="testimonial-two">
-		<div class="testimonial-two_shadow" style="background-image:url(assets/images/background/pattern-25.png)"></div>
-		<div class="auto-container">
-			<!-- Sec Title -->
-			<div class="sec-title">
-				<div class="d-flex justify-content-between align-items-center flex-wrap">
-					<div class="left-box">
-						<div class="sec-title_title">
-							CLIENT TESTIMONIALS
-							<div class="sec-title_dots">
-								<span></span>
-								<span></span>
-								<span></span>
-							</div>
+<!-- Testimonils -->
+<section class="testimonial-two">
+	<div class="testimonial-two_shadow" style="background-image:url(assets/images/background/pattern-25.png)"></div>
+	<div class="auto-container">
+		<!-- Sec Title -->
+		<div class="sec-title">
+			<div class="d-flex justify-content-between align-items-center flex-wrap">
+				<div class="left-box">
+					<div class="sec-title_title">
+						CLIENT TESTIMONIALS
+						<div class="sec-title_dots">
+							<span></span>
+							<span></span>
+							<span></span>
 						</div>
-						<h2 class="sec-title_heading">Expert strategies, <br> proven SEO Success</h2>
 					</div>
-					<div class="right-box">
-						<div class="testimonial-two_arrows" style="background-image:url(assets/images/background/pattern-20.png)"></div>
-						<div class="d-flex justify-content-between align-items-center flex-wrap">
-							<div class="testimonial-one_talk d-flex align-items-center"><span class="up-down_animation" style="opacity: 1;"><div style="display: block; text-align: start; position: relative;"><div style="position:relative;display:inline-block;"><div style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform-origin: 50% 100%; transform: translate(0px, 0px); color: rgb(14, 14, 254);">L</div><div style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform-origin: 50% 100%; transform: translate(0px, 0px); color: rgb(18, 14, 253);">e</div><div style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform-origin: 50% 100%; transform: translate(0px, 0px); color: rgb(22, 14, 253);">t</div><div style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform-origin: 50% 100%; transform: translate(0px, 0px); color: rgb(27, 14, 252);">s</div></div> <div style="position:relative;display:inline-block;"><div style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform-origin: 50% 100%; transform: translate(0px, 0px); color: rgb(33, 14, 252);">T</div><div style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform-origin: 50% 100%; transform: translate(0px, 0px); color: rgb(39, 15, 251);">a</div><div style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform-origin: 50% 100%; transform: translate(0px, 0px); color: rgb(45, 15, 251);">l</div><div style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform-origin: 50% 100%; transform: translate(0px, 0px); color: rgb(52, 15, 250);">k</div></div></div></span> <i><img src="assets/images/icons/hand-shake.png" alt=""></i></div>
-							<!-- Button Box -->
-							<div class="testimonial-two_button d-flex justify-content-end">
-								<a href="contact.html" class="theme-btn btn-style-three">
-									<span class="btn-wrap">
-										<span class="text-one">Contact Us</span>
-										<span class="text-two">Contact Us</span>
-									</span>
-								</a>
-							</div>
-						</div>
-						<div class="sec-title_text">Collaborate Consulting exists to find the place where to being <br> seemingly disparate interests meet.</div>
-					</div>
+					<h2 class="sec-title_heading">Expert strategies, <br> proven SEO Success</h2>
 				</div>
-			</div>
-			<div class="row clearfix">
-				
-				<!-- Testimonial Two Rating Column -->
-				<div class="testimonial-two_rating-column col-lg-4 col-md-4 col-sm-12">
-					<div class="testimonial-two_rating-outer">
-						<div class="testimonial-two_rating">4.9</div>
-						<div class="testimonial-two_authors">
-							<ul>
-								<li><img src="assets/images/main-slider/author-1.png" alt=""></li>
-								<li><img src="assets/images/main-slider/author-2.png" alt=""></li>
-								<li><img src="assets/images/main-slider/author-3.png" alt=""></li>
-								<li><img src="assets/images/main-slider/author-4.png" alt=""></li>
-							</ul>
-							<div class="testimonial-two_reviews">
-								Our Client <br> (5k + Reviews)
-							</div>
-						</div>
-						<h4 class="testimonial-two_title">Customer experiences that speak for themselves</h4>
+				<div class="right-box">
+					<div class="testimonial-two_arrows" style="background-image:url(assets/images/background/pattern-20.png)"></div>
+					<div class="d-flex justify-content-between align-items-center flex-wrap">
+						<div class="testimonial-one_talk d-flex align-items-center"><span class="up-down_animation" style="opacity: 1;">
+								<div style="display: block; text-align: start; position: relative;">
+									<div style="position:relative;display:inline-block;">
+										<div style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform-origin: 50% 100%; transform: translate(0px, 0px); color: rgb(14, 14, 254);">L</div>
+										<div style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform-origin: 50% 100%; transform: translate(0px, 0px); color: rgb(18, 14, 253);">e</div>
+										<div style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform-origin: 50% 100%; transform: translate(0px, 0px); color: rgb(22, 14, 253);">t</div>
+										<div style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform-origin: 50% 100%; transform: translate(0px, 0px); color: rgb(27, 14, 252);">s</div>
+									</div>
+									<div style="position:relative;display:inline-block;">
+										<div style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform-origin: 50% 100%; transform: translate(0px, 0px); color: rgb(33, 14, 252);">T</div>
+										<div style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform-origin: 50% 100%; transform: translate(0px, 0px); color: rgb(39, 15, 251);">a</div>
+										<div style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform-origin: 50% 100%; transform: translate(0px, 0px); color: rgb(45, 15, 251);">l</div>
+										<div style="position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform-origin: 50% 100%; transform: translate(0px, 0px); color: rgb(52, 15, 250);">k</div>
+									</div>
+								</div>
+							</span> <i><img src="assets/images/icons/hand-shake.png" alt=""></i></div>
 						<!-- Button Box -->
-						<div class="testimonial-two_title-button">
-							<a href="testimonial.html" class="theme-btn btn-style-one">
+						<div class="testimonial-two_button d-flex justify-content-end">
+							<a href="contact.html" class="theme-btn btn-style-three">
 								<span class="btn-wrap">
-									<span class="text-one">Book Now</span>
-									<span class="text-two">Book Now</span>
+									<span class="text-one">Contact Us</span>
+									<span class="text-two">Contact Us</span>
 								</span>
 							</a>
 						</div>
 					</div>
+					<div class="sec-title_text">Collaborate Consulting exists to find the place where to being <br> seemingly disparate interests meet.</div>
 				</div>
-				
-				<!-- Testimonial Two Rating Column -->
-				<div class="testimonial-two_carousel-column col-lg-8 col-md-8 col-sm-12">
-					<div class="testimonial-two_carousel-outer" style="background-image:url(assets/images/background/pattern-23.png)">
-						<div class="testimonial-two_carousel swiper-container swiper-container-initialized swiper-container-horizontal swiper-container-pointer-events">
-							<div class="swiper-wrapper" id="swiper-wrapper-1e36b5f4b135cdd4" aria-live="off" style="transform: translate3d(-1504px, 0px, 0px); transition-duration: 0ms;"><div class="swiper-slide swiper-slide-duplicate swiper-slide-duplicate-active" data-swiper-slide-index="2" role="group" aria-label="1 / 8" style="width: 376px;">
-									<!-- Testimonial Block Two -->
-									<div class="testimonial-block_two">
-										<div class="testimonial-block_two-inner">
-											<div class="testimonial-block_two-text">“ A studio with passionate, professional and full creativity. Much more than i’m expect. Great services, high quality products &amp; affordable prices. I’m extremly satisfied!. ”</div>
-											<div class="testimonial-block_two-author">
-												<div class="testimonial-block_two-author_image">
-													<img src="assets/images/resource/author-2.jpg" alt="">
-												</div>
-												Michel Markar
-												<span>CEO Archin Studio</span>
-											</div>
-											<div class="testimonial-block_two-rating">
-												5.0 &nbsp;
-												<span class="fa fa-star"></span>
-												<span class="fa fa-star"></span>
-												<span class="fa fa-star"></span>
-												<span class="fa fa-star"></span>
-												<span class="fa fa-star"></span>
-											</div>
-										</div>
-									</div>
-								</div><div class="swiper-slide swiper-slide-duplicate swiper-slide-duplicate-next" data-swiper-slide-index="3" role="group" aria-label="2 / 8" style="width: 376px;">
-									<!-- Testimonial Block Two -->
-									<div class="testimonial-block_two alternate">
-										<div class="testimonial-block_two-inner">
-											<div class="testimonial-block_two-text">“ A studio with passionate, professional and full creativity. Much more than i’m expect. Great services, high quality products &amp; affordable prices. I’m extremly satisfied!. ”</div>
-											<div class="testimonial-block_two-author">
-												<div class="testimonial-block_two-author_image">
-													<img src="assets/images/resource/author-3.jpg" alt="">
-												</div>
-												Smith Gordon
-												<span>CEO Archin Studio</span>
-											</div>
-											<div class="testimonial-block_two-rating">
-												5.0 &nbsp;
-												<span class="fa fa-star"></span>
-												<span class="fa fa-star"></span>
-												<span class="fa fa-star"></span>
-												<span class="fa fa-star"></span>
-												<span class="fa fa-star"></span>
-											</div>
-										</div>
-									</div>
-								</div>
-
-								<!-- Slide -->
-								<div class="swiper-slide" data-swiper-slide-index="0" role="group" aria-label="3 / 8" style="width: 376px;">
-									<!-- Testimonial Block Two -->
-									<div class="testimonial-block_two">
-										<div class="testimonial-block_two-inner">
-											<div class="testimonial-block_two-text">“ A studio with passionate, professional and full creativity. Much more than i’m expect. Great services, high quality products &amp; affordable prices. I’m extremly satisfied!. ”</div>
-											<div class="testimonial-block_two-author">
-												<div class="testimonial-block_two-author_image">
-													<img src="assets/images/resource/author-2.jpg" alt="">
-												</div>
-												Michel Markar
-												<span>CEO Archin Studio</span>
-											</div>
-											<div class="testimonial-block_two-rating">
-												5.0 &nbsp;
-												<span class="fa fa-star"></span>
-												<span class="fa fa-star"></span>
-												<span class="fa fa-star"></span>
-												<span class="fa fa-star"></span>
-												<span class="fa fa-star"></span>
-											</div>
-										</div>
-									</div>
-								</div>
-								
-								<!-- Slide -->
-								<div class="swiper-slide swiper-slide-prev" data-swiper-slide-index="1" role="group" aria-label="4 / 8" style="width: 376px;">
-									<!-- Testimonial Block Two -->
-									<div class="testimonial-block_two alternate">
-										<div class="testimonial-block_two-inner">
-											<div class="testimonial-block_two-text">“ A studio with passionate, professional and full creativity. Much more than i’m expect. Great services, high quality products &amp; affordable prices. I’m extremly satisfied!. ”</div>
-											<div class="testimonial-block_two-author">
-												<div class="testimonial-block_two-author_image">
-													<img src="assets/images/resource/author-3.jpg" alt="">
-												</div>
-												Smith Gordon
-												<span>CEO Archin Studio</span>
-											</div>
-											<div class="testimonial-block_two-rating">
-												5.0 &nbsp;
-												<span class="fa fa-star"></span>
-												<span class="fa fa-star"></span>
-												<span class="fa fa-star"></span>
-												<span class="fa fa-star"></span>
-												<span class="fa fa-star"></span>
-											</div>
-										</div>
-									</div>
-								</div>
-								
-								<!-- Slide -->
-								<div class="swiper-slide swiper-slide-active" data-swiper-slide-index="2" role="group" aria-label="5 / 8" style="width: 376px;">
-									<!-- Testimonial Block Two -->
-									<div class="testimonial-block_two">
-										<div class="testimonial-block_two-inner">
-											<div class="testimonial-block_two-text">“ A studio with passionate, professional and full creativity. Much more than i’m expect. Great services, high quality products &amp; affordable prices. I’m extremly satisfied!. ”</div>
-											<div class="testimonial-block_two-author">
-												<div class="testimonial-block_two-author_image">
-													<img src="assets/images/resource/author-2.jpg" alt="">
-												</div>
-												Michel Markar
-												<span>CEO Archin Studio</span>
-											</div>
-											<div class="testimonial-block_two-rating">
-												5.0 &nbsp;
-												<span class="fa fa-star"></span>
-												<span class="fa fa-star"></span>
-												<span class="fa fa-star"></span>
-												<span class="fa fa-star"></span>
-												<span class="fa fa-star"></span>
-											</div>
-										</div>
-									</div>
-								</div>
-								
-								<!-- Slide -->
-								<div class="swiper-slide swiper-slide-next" data-swiper-slide-index="3" role="group" aria-label="6 / 8" style="width: 376px;">
-									<!-- Testimonial Block Two -->
-									<div class="testimonial-block_two alternate">
-										<div class="testimonial-block_two-inner">
-											<div class="testimonial-block_two-text">“ A studio with passionate, professional and full creativity. Much more than i’m expect. Great services, high quality products &amp; affordable prices. I’m extremly satisfied!. ”</div>
-											<div class="testimonial-block_two-author">
-												<div class="testimonial-block_two-author_image">
-													<img src="assets/images/resource/author-3.jpg" alt="">
-												</div>
-												Smith Gordon
-												<span>CEO Archin Studio</span>
-											</div>
-											<div class="testimonial-block_two-rating">
-												5.0 &nbsp;
-												<span class="fa fa-star"></span>
-												<span class="fa fa-star"></span>
-												<span class="fa fa-star"></span>
-												<span class="fa fa-star"></span>
-												<span class="fa fa-star"></span>
-											</div>
-										</div>
-									</div>
-								</div>
-								
-							<div class="swiper-slide swiper-slide-duplicate" data-swiper-slide-index="0" role="group" aria-label="7 / 8" style="width: 376px;">
-									<!-- Testimonial Block Two -->
-									<div class="testimonial-block_two">
-										<div class="testimonial-block_two-inner">
-											<div class="testimonial-block_two-text">“ A studio with passionate, professional and full creativity. Much more than i’m expect. Great services, high quality products &amp; affordable prices. I’m extremly satisfied!. ”</div>
-											<div class="testimonial-block_two-author">
-												<div class="testimonial-block_two-author_image">
-													<img src="assets/images/resource/author-2.jpg" alt="">
-												</div>
-												Michel Markar
-												<span>CEO Archin Studio</span>
-											</div>
-											<div class="testimonial-block_two-rating">
-												5.0 &nbsp;
-												<span class="fa fa-star"></span>
-												<span class="fa fa-star"></span>
-												<span class="fa fa-star"></span>
-												<span class="fa fa-star"></span>
-												<span class="fa fa-star"></span>
-											</div>
-										</div>
-									</div>
-								</div><div class="swiper-slide swiper-slide-duplicate swiper-slide-duplicate-prev" data-swiper-slide-index="1" role="group" aria-label="8 / 8" style="width: 376px;">
-									<!-- Testimonial Block Two -->
-									<div class="testimonial-block_two alternate">
-										<div class="testimonial-block_two-inner">
-											<div class="testimonial-block_two-text">“ A studio with passionate, professional and full creativity. Much more than i’m expect. Great services, high quality products &amp; affordable prices. I’m extremly satisfied!. ”</div>
-											<div class="testimonial-block_two-author">
-												<div class="testimonial-block_two-author_image">
-													<img src="assets/images/resource/author-3.jpg" alt="">
-												</div>
-												Smith Gordon
-												<span>CEO Archin Studio</span>
-											</div>
-											<div class="testimonial-block_two-rating">
-												5.0 &nbsp;
-												<span class="fa fa-star"></span>
-												<span class="fa fa-star"></span>
-												<span class="fa fa-star"></span>
-												<span class="fa fa-star"></span>
-												<span class="fa fa-star"></span>
-											</div>
-										</div>
-									</div>
-								</div></div>
-							
-							<!-- Slider One Arrows -->
-							<div class="testimonial-two_arrow">
-								<!-- If we need navigation buttons -->
-								<div class="testimonial-two_carousel-prev fas fa-arrow-left fa-fw" tabindex="0" role="button" aria-label="Previous slide" aria-controls="swiper-wrapper-1e36b5f4b135cdd4"></div>
-								<div class="testimonial-two_carousel-next fas fa-arrow-right fa-fw" tabindex="0" role="button" aria-label="Next slide" aria-controls="swiper-wrapper-1e36b5f4b135cdd4"></div>
-							</div>
-							
-						<span class="swiper-notification" aria-live="assertive" aria-atomic="true"></span></div>
-						
-					</div>
-				</div>
-				
 			</div>
 		</div>
-	</section>
- <!-- why us end -->
+		<div class="row clearfix">
+
+			<!-- Testimonial Two Rating Column -->
+			<div class="testimonial-two_rating-column col-lg-4 col-md-4 col-sm-12">
+				<div class="testimonial-two_rating-outer">
+					<div class="testimonial-two_rating">4.9</div>
+					<h4 class="testimonial-two_title">Customer experiences that speak for themselves</h4>
+					<!-- Button Box -->
+					<div class="testimonial-two_title-button">
+						<a href="testimonial.html" class="theme-btn btn-style-one">
+							<span class="btn-wrap">
+								<span class="text-one">Book Now</span>
+								<span class="text-two">Book Now</span>
+							</span>
+						</a>
+					</div>
+				</div>
+			</div>
+
+			<!-- Testimonial Two Rating Column -->
+			<div class="testimonial-two_carousel-column col-lg-8 col-md-8 col-sm-12">
+				<div class="testimonial-two_carousel-outer" style="background-image:url(assets/images/background/pattern-23.png)">
+					<div class="testimonial-two_carousel swiper-container swiper-container-initialized swiper-container-horizontal swiper-container-pointer-events">
+						<div class="swiper-wrapper" id="swiper-wrapper-1e36b5f4b135cdd4" aria-live="off" style="transform: translate3d(-1504px, 0px, 0px); transition-duration: 0ms;">
+							<div class="swiper-slide swiper-slide-duplicate swiper-slide-duplicate-active" data-swiper-slide-index="2" role="group" aria-label="1 / 8" style="width: 376px;">
+								<!-- Testimonial Block Two -->
+								<div class="testimonial-block_two">
+									<div class="testimonial-block_two-inner">
+										<div class="testimonial-block_two-text">“ I joined Aakash Associates for offline accounting and taxation training, 
+											and it was the best career decision. The trainers are knowledgeable, use real-time examples, and give 
+											hands-on practice in Tally, GST, PF, ESI, and Income Tax. Highly recommended! ”</div>
+										<div class="testimonial-block_two-author">
+											<div class="testimonial-block_two-author_image">
+												<img src="assets/images/resource/review_1.png" alt="">
+											</div>
+											Rajesh Kumar
+										</div>
+										<div class="testimonial-block_two-rating">
+											5.0 &nbsp;
+											<span class="fa fa-star"></span>
+											<span class="fa fa-star"></span>
+											<span class="fa fa-star"></span>
+											<span class="fa fa-star"></span>
+											<span class="fa fa-star"></span>
+										</div>
+									</div>
+								</div>
+							</div>
+							<div class="swiper-slide swiper-slide-duplicate swiper-slide-duplicate-next" data-swiper-slide-index="3" role="group" aria-label="2 / 8" style="width: 376px;">
+								<!-- Testimonial Block Two -->
+								<div class="testimonial-block_two alternate">
+									<div class="testimonial-block_two-inner">
+										<div class="testimonial-block_two-text">“ I highly recommend the accounting and taxation training at Aakash Associates. 
+											The 60-day program includes practical sessions with real company data and covers 
+											Tally and Balance Sheet preparation. The special summer batch offer provided great
+											 value for money.”</div>
+										<div class="testimonial-block_two-author">
+											<div class="testimonial-block_two-author_image">
+												<img src="assets/images/resource/review_2.png" alt="">
+											</div>
+											Ashwin Raj
+										</div>
+										<div class="testimonial-block_two-rating">
+											4.3 &nbsp;
+											<span class="fa fa-star"></span>
+											<span class="fa fa-star"></span>
+											<span class="fa fa-star"></span>
+											<span class="fa fa-star"></span>
+											<span class="fa fa-star"></span>
+										</div>
+									</div>
+								</div>
+							</div>
+
+							<!-- Slide -->
+							<div class="swiper-slide" data-swiper-slide-index="0" role="group" aria-label="3 / 8" style="width: 376px;">
+								<!-- Testimonial Block Two -->
+								<div class="testimonial-block_two">
+									<div class="testimonial-block_two-inner">
+										<div class="testimonial-block_two-text">“Going from zero to an accounting career in 60 days is a testament to Aakash 
+											Associates' practical training. The program covers essential skills like Tally, GST, and balance sheet 
+											preparation. The small class size and excellent placement support helped me secure my first job.”</div>
+										<div class="testimonial-block_two-author">
+											<div class="testimonial-block_two-author_image">
+												<img src="assets/images/resource/review_3.png" alt="">
+											</div>
+											Priyadharshini
+										</div>
+										<div class="testimonial-block_two-rating">
+											4.0 &nbsp;
+											<span class="fa fa-star"></span>
+											<span class="fa fa-star"></span>
+											<span class="fa fa-star"></span>
+											<span class="fa fa-star"></span>
+											<span class="fa fa-star"></span>
+										</div>
+									</div>
+								</div>
+							</div>
+
+							<!-- Slide -->
+							<div class="swiper-slide swiper-slide-prev" data-swiper-slide-index="1" role="group" aria-label="4 / 8" style="width: 376px;">
+								<!-- Testimonial Block Two -->
+								<div class="testimonial-block_two alternate">
+									<div class="testimonial-block_two-inner">
+										<div class="testimonial-block_two-text">“ Aakash Associates provides practical accounting and taxation training in a professional
+											 yet friendly environment. The course covers Tally, GST, and Income Tax with real-world examples, and experienced 
+											 trainers simplify complex topics. I now feel fully prepared for an accounting job.”</div>
+										<div class="testimonial-block_two-author">
+											<div class="testimonial-block_two-author_image">
+												<img src="assets/images/resource/review_4.png" alt="">
+											</div>
+											Yamini
+										</div>
+										<div class="testimonial-block_two-rating">
+											5.0 &nbsp;
+											<span class="fa fa-star"></span>
+											<span class="fa fa-star"></span>
+											<span class="fa fa-star"></span>
+											<span class="fa fa-star"></span>
+											<span class="fa fa-star"></span>
+										</div>
+									</div>
+								</div>
+							</div>
+
+						<!-- Slider One Arrows -->
+						<div class="testimonial-two_arrow">
+							<!-- If we need navigation buttons -->
+							<div class="testimonial-two_carousel-prev fas fa-arrow-left fa-fw" tabindex="0" role="button" aria-label="Previous slide" aria-controls="swiper-wrapper-1e36b5f4b135cdd4"></div>
+							<div class="testimonial-two_carousel-next fas fa-arrow-right fa-fw" tabindex="0" role="button" aria-label="Next slide" aria-controls="swiper-wrapper-1e36b5f4b135cdd4"></div>
+						</div>
+
+						<span class="swiper-notification" aria-live="assertive" aria-atomic="true"></span>
+					</div>
+
+				</div>
+			</div>
+
+		</div>
+	</div>
+</section>
+<!-- why us end -->
 <?php include './assets/layout/footer.php' ?>

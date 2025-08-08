@@ -1222,7 +1222,12 @@ img {
 @media (max-width:1300px) and (min-width:1180px){
 	.sec-title_heading {
 		font-size: 40px;
-		line-height: 30px;
+		line-height: 50px;
+	}
+	.counter_step_class .sec-title_heading {
+		font-size: 32px !important;
+		line-height: 36px !important;
+		text-align: center;
 	}
 	.offer-one_title p{
 		font-size: 13px;

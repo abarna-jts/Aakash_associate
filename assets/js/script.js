@@ -298,14 +298,13 @@
 		follower.removeClass("active");
 	});   
 	// CURSOR End
-
-
+	
 	
 	// Main Slider
 	var slider = new Swiper('.main-slider', {
 		slidesPerView: 1,
 		spaceBetween: 0,
-		loop: true,
+		loop: false,
 		autoplay: {
 			enabled: false,
 			delay: 60000,

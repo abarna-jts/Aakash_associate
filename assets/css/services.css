@@ -605,13 +605,34 @@
         margin-right: 10px;
     }
 
-    .companies_ul li{
+    .companies_ul li {
         font-size: 15px;
     }
-    .companies_dots span{
+
+    .companies_dots span {
         margin-right: 10px;
     }
 
-    .company-types .company-type{
+    .company-types .company-type {
         display: block;
+    }
+
+    @media(max-width:1300px) and (min-width:1140px) {
+        .company-types {
+            display: inline-grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
+        }
+
+        .includes-grid {
+            display: inline-grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
+        }
+
+        .section h2 {
+            font-size: 1.6rem;
+        }
+
+        
     }

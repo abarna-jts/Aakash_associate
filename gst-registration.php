@@ -48,19 +48,19 @@
                                 <div class="offer-one_images_outer">
                                     <!-- Image -->
                                     <div class="offer-one_image active">
-                                        <img src="assets/images/resource/offer-1.jpg" alt="" />
+                                        <img src="assets/images/resource/img-6.png" alt="" />
                                     </div>
                                     <!-- Image -->
                                     <div class="offer-one_image two">
-                                        <img src="assets/images/resource/offer-2.jpg" alt="" />
+                                        <img src="assets/images/resource/img-5.png" alt="" />
                                     </div>
                                     <!-- Image -->
                                     <div class="offer-one_image three">
-                                        <img src="assets/images/resource/offer-3.jpg" alt="" />
+                                        <img src="assets/images/resource/img-4.png" alt="" />
                                     </div>
                                     <!-- Image -->
                                     <div class="offer-one_image four">
-                                        <img src="assets/images/resource/offer-4.jpg" alt="" />
+                                        <img src="assets/images/resource/img-3.png" alt="" />
                                     </div>
                                 </div>
                             </div>
