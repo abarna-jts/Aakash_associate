@@ -521,11 +521,12 @@
         /* Responsive Design */
         @media (max-width: 768px) {
             .hero-title {
-                font-size: 2.5rem;
+                font-size: 2.3rem;
+                line-height: 52px !important;
             }
 
             .hero-subtitle {
-                font-size: 1.1rem;
+                font-size: 16px;
             }
 
             .section-title {
@@ -968,4 +969,104 @@
             .process_steps .section-title::after {
                 left: 46%;
             }
+        }
+
+        @media (max-width:680px) {
+            .hero-banner {
+                background: linear-gradient(135deg, #140efd 0%, #b614ed 100%);
+                min-height: 380px;
+            }
+
+            .process-one__shape-2 {
+                display: none;
+            }
+
+            .process_steps {
+                margin-top: 30px;
+            }
+
+            .section-title::after {
+                bottom: -14px;
+                left: 41%;
+            }
+
+            .process-one__count-box {
+                position: absolute;
+                top: 100%;
+                left: 71px;
+                transform: rotate(89deg);
+                z-index: 2;
+            }
+
+            .process-one__single--two .process-one__count-box {
+                top: inherit;
+                bottom: 3px;
+                right: 45px;
+                transform: rotate(89deg);
+            }
+
+            .process-one__single--four .process-one__count-box {
+                display: none
+            }
+
+            .process-one__count-box:before {
+                position: absolute;
+                font-size: 14px;
+                line-height: 14px;
+                font-weight: 500;
+                counter-increment: count;
+                content: "";
+                color: #fff;
+                background-color: #192919;
+                height: 22px;
+                width: 20px;
+                display: flex;
+                /* top: -12px; */
+                left: 7px;
+                align-items: center;
+                justify-content: flex-end;
+                -webkit-transition: all 500ms ease;
+                transition: all 500ms ease;
+            }
+
+            .process-one__count-box:nth-child(1):after {
+                content: "";
+                position: absolute;
+                top: -11px;
+                left: 25px;
+            }
+
+            .process-one__top {
+                padding: 26px 0px 10px 0px;
+            }
+
+            .limitations-section .section-title {
+                color: #FF7F00;
+                margin-bottom: 15px;
+            }
+
+            .services_benefit .includes-grid {
+                display: block;
+            }
+
+            .company-type {
+                margin-bottom: 15px;
+            }
+
+            .profile-card {
+                width: 89%;
+                height: 350px;
+                border-radius: 20px;
+                padding: 0px;
+                margin: 28px 15px;
+                overflow: hidden;
+                position: relative;
+                background: white;
+                box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+            }
+
+            .IEC_process .process_width {
+                width: 100% !important;
+            }
+
         }

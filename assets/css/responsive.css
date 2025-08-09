@@ -158,18 +158,16 @@
 		bottom: 0px;
 		border-radius: 0px;
 	}
-
 }
 
 @media (max-width:767px) {
 	.slider-one_heading {
-		line-height: 61px !important;
-		font-size: 55px !important;
+		line-height: 61px;
+		font-size: 55px;
 	}
 }
 
 @media only screen and (min-width: 768px) and (max-width: 1240px) {
-
 	.time-table-section .table-outer {
 		overflow-y: visible;
 		overflow-x: auto;
@@ -274,11 +272,9 @@
 	.news-block_three-content {
 		padding-left: 0px;
 	}
-
 }
 
 @media only screen and (max-width: 1140px) {
-
 	.main-header .main-menu .navigation>li {
 		margin-right: 15px;
 	}
@@ -436,11 +432,9 @@
 	.blog-more_posts h6 {
 		font-size: 16px;
 	}
-
 }
 
 @media only screen and (max-width: 768px) {
-
 	.project-detail_info {
 		display: block;
 	}
@@ -449,11 +443,9 @@
 		width: 33%;
 		display: inline-block;
 	}
-
 }
 
 @media only screen and (max-width: 1032px) {
-
 	.main-header_button {
 		display: none;
 	}
@@ -493,11 +485,9 @@
 	.footer-type_title {
 		font-size: 120px;
 	}
-
 }
 
 @media only screen and (max-width: 1023px) {
-
 	.main-header .main-box .logo-box {
 		position: relative;
 		left: 0px;
@@ -601,11 +591,9 @@
 	.business-one_video-content {
 		margin-right: 0px;
 	}
-
 }
 
 @media only screen and (max-width: 991px) {
-
 	.business-one_content-column {
 		order: 1;
 	}
@@ -671,7 +659,7 @@
 	}
 
 	.clients-one_title {
-		display: none;
+		display: block;
 	}
 
 	.about-one_image-outer {
@@ -770,7 +758,6 @@
 	.error-one_heading span {
 		font-size: 30px;
 	}
-
 }
 
 @media only screen and (max-width: 820px) {}
@@ -1104,7 +1091,7 @@
 	}
 
 	.achieve-one {
-		padding-bottom: 125px;
+		padding-bottom: 50px;
 	}
 
 	.video-one .video-box {

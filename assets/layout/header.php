@@ -93,7 +93,7 @@
 						<div class="d-flex justify-content-between align-items-center">
 
 							<div class="logo-box">
-								<div class="logo"><a href="index.html"><img src="assets/images/logo.png" alt="" title="ITHUB"></a></div>
+								<div class="logo"><a href="index.php"><img src="assets/images/logo.png" alt="" title="ITHUB"></a></div>
 							</div>
 
 							<div class="nav-outer d-flex flex-wrap">
@@ -110,111 +110,63 @@
 
 									<div class="navbar-collapse collapse clearfix" id="navbarSupportedContent">
 										<ul class="navigation clearfix">
+											<li><a href="index.php">HOME</a></li>
+											<li><a href="about_us.php">ABOUT</a></li>
 											<li class="dropdown has-mega-menu"><a href="#">I WANT TO STEP INTO</a>
 												<div class="mega-menu">
 													<div class="mega-menu-bar row clearfix">
 														<div class="column col-lg-3 col-md-12 col-sm-12">
 															<h6>Startup Center</h6>
 															<ul>
-																<li><a href="./company-registration.php">Company Registration</a></li>
-																<li><a href="index-2.html">Sole Proprietorship</a></li>
-																<li><a href="index-3.html">One Person Company</a></li>
-																<li><a href="index-3.html">Partnership firm</a></li>
-																<li><a href="index-3.html">Limited Liability Partnership</a></li>
-																<li><a href="index-3.html">Private Limited Company</a></li>
-																<li><a href="index-3.html">Limited Company</a></li>
+																<li><a href="company-registration.php">Company Registration</a></li>
+																<li><a href="sole-proprietorship.php">Sole Proprietorship</a></li>
+																<li><a href="./opc-registration.php">One Person Company</a></li>
+																<li><a href="./partnership-firm-registration.php">Partnership firm</a></li>
+																<li><a href="./llp-registration.php">Limited Liability Partnership</a></li>
+																<li><a href="./pvt-ltd-company-registration.php">Private Limited Company</a></li>
+																<li><a href="./limited-company-registration.php">Limited Company</a></li>
 																<li><a href="nidhi-company-registration.php">Nidhi Company</a></li>
-																<li><a href="index-3.html">Producer Company</a></li>
-																<li><a href="index-3.html">Section 8 Company</a></li>
-																<li><a href="index-3.html">Business Loan</a></li>
+																<li><a href="farmer-producer-company.php">Producer Company</a></li>
+																<li><a href="ngo-registration-online.php">Section 8 Company</a></li>
+																<li><a href="bussiness-funding.php">Business Loan</a></li>
 															</ul>
 
 														</div>
 													</div>
 												</div>
 											</li>
-											<li class="dropdown has-mega-menu"><a href="#">MANAGE MY BUSINESS</a>
+											<li class="dropdown has-mega-menu"><a href="#">I WANT TO STEP INTO</a>
 												<div class="mega-menu">
 													<div class="mega-menu-bar row clearfix">
 														<div class="column col-lg-3 col-md-12 col-sm-12">
-															<h6>Registration & Liaison Works</h6>
+															<h6>Startup Center</h6>
 															<ul>
-																<li><a href="index-2.html">Udyam/MSME Registration</a></li>
-																<li><a href="index-2.html">GST Registration / Amendment</a></li>
-																<li><a href="index-2.html">FSSAI Food & Catering License</a></li>
-																<li><a href="index-2.html">Import Export Code</a></li>
-																<li><a href="index-2.html">Trust / NGO Registration</a></li>
-																<li><a href="index-2.html">PAN Registration/Correction</a></li>
-																<li><a href="index-2.html">TAN Registration</a></li>
-																<li><a href="index-2.html">ESI Registration / Filing</a></li>
-																<li><a href="index-2.html">Employee Provident Fund</a></li>
-																<li><a href="index-2.html">HR & Payroll Services</a></li>
-																<li><a href="index-2.html">Professional Tax Registration</a></li>
-																<li><a href="index-2.html">Shop & Establishment</a></li>
-																<li><a href="index-2.html">Labour Welfare Fund</a></li>
-																<li><a href="index-2.html">Labour Contract License</a></li>
-																<li><a href="index-2.html">Factory License</a></li>
-
-
+																<li><a href="./udyam-msme-registration.php">Udyam/MSME Registration</a></li>
+																<li><a href="./gst-registration.php">GST Registration / Amendment</a></li>
+																<li><a href="./food-license-registration.php">FSSAI Food & Catering License</a></li>
+																<li><a href="./iec-registration.php">Import Export Code</a></li>
+																<li><a href="./charitable-trust-ngo-registration.php">Trust / NGO Registration</a></li>
+																<li><a href="./pan-registration.php">PAN Registration/Correction</a></li>
+																<li><a href="./tds-tan-registration.php">TAN Registration</a></li>
+																<li><a href="./esi-registartion.PHP">ESI Registration / Filing</a></li>
+																<li><a href="./pf-registration.PHP">Employee Provident Fund</a></li>
+																<li><a href="./hr-payroll-service.PHP">HR & Payroll Services</a></li>
+																<li><a href="./pt-registration.PHP">Professional Tax Registration</a></li>
+																<li><a href="./shops-and-establishment-registration.php">Shop & Establishment</a></li>
+																<li><a href="./labour-welfare-fund-registration.php">Labour Welfare Fund</a></li>
+																<li><a href="./labour-contract-license-registration.php">Labour Contract License</a></li>
+																<!-- <li><a href="">Factory License</a></li>
+																		<li><a href="">Fire License</a></li>
+																		<li><a href="">Training Programs</a></li>
+																		<li><a href="">Digital Signature</a></li> -->
 															</ul>
-
 														</div>
 													</div>
 												</div>
 											</li>
-											<!-- <li class="dropdown"><a href="#">About</a>
-											<ul>
-												<li><a href="about.html">About us</a></li>
-												<li><a href="faq.html">Faq</a></li>
-												<li><a href="price.html">price</a></li>
-												<li><a href="testimonial.html">Testimonial</a></li>
-												<li><a href="privacy.html">Privacy Policy</a></li>
-												<li><a href="terms.html">Terms & Condition</a></li>
-												<li class="dropdown"><a href="#">Team</a>
-													<ul>
-														<li><a href="team.html">Team</a></li>
-														<li><a href="team-detail.html">Team Detail</a></li>
-													</ul>
-												</li>
-											</ul>
-										</li>
-										<li class="dropdown"><a href="#">Services</a>
-											<ul>
-												<li><a href="services.html">services</a></li>
-												<li><a href="service-detail.html">services detail</a></li>
-											</ul>
-										</li>
-										<li class="dropdown"><a href="#">project</a>
-											<ul>
-												<li><a href="project.html">project</a></li>
-												<li><a href="project-detail.html">project detail</a></li>
-											</ul>
-										</li>
-										<li class="dropdown"><a href="#">shop</a>
-											<ul>
-												<li><a href="shop.html">shop</a></li>
-												<li><a href="shop-detail.html">shop detail</a></li>
-												<li><a href="cart.html">shoping Cart</a></li>
-												<li><a href="checkout.html">CheckOut</a></li>
-												<li><a href="register.html">Register</a></li>
-												<li><a href="coming-soon.html">coming soon</a></li>
-											</ul>
-										</li>
-										<li class="dropdown"><a href="#">Blog</a>
-											<ul>
-												<li><a href="blog.html">Blog 01</a></li>
-												<li><a href="blog-2.html">Blog 02</a></li>
-												<li><a href="blog-classic.html">Blog classic</a></li>
-												<li><a href="blog-detail.html">Blog Detail</a></li>
-												<li><a href="not-found.html">Not Found</a></li>
-											</ul>
-										</li>
-										<li class="dropdown"><a href="#">Contact</a>
-											<ul>
-												<li><a href="contact.html">Contact</a></li>
-												<li><a href="contact-2.html">Contact 02</a></li>
-											</ul>
-										</li> -->
+
+											<li><a href="career.php">CAREER</a></li>
+											<li><a href="contact.php">CONTACT US</a></li>
 										</ul>
 									</div>
 								</nav>
@@ -261,7 +213,7 @@
 				<div class="close-btn"><span class="icon fa-xmark"></span></div>
 
 				<nav class="menu-box">
-					<div class="nav-logo"><a href="index.php"><img src="assets/images/mobile-logo.svg" alt="" title=""></a></div>
+					<div class="nav-logo"><a href="index.php"><img src="assets/images/logo.png" alt="" title=""></a></div>
 					<div class="menu-outer"><!--Here Menu Will Come Automatically Via Javascript / Same Menu as in Header--></div>
 				</nav>
 			</div>
@@ -429,7 +381,7 @@
 															</div>
 														</div>
 													</li>
-													
+
 													<li><a href="career.php">CAREER</a></li>
 												</ul>
 											</div>
@@ -477,7 +429,7 @@
 						<div class="close-btn"><span class="icon fa-xmark"></span></div>
 
 						<nav class="menu-box">
-							<div class="nav-logo"><a href="index.php"><img src="assets/images/mobile-logo.svg" alt="" title=""></a></div>
+							<div class="nav-logo"><a href="index.php"><img src="assets/images/logo.png" alt="" title=""></a></div>
 							<div class="menu-outer"><!--Here Menu Will Come Automatically Via Javascript / Same Menu as in Header--></div>
 						</nav>
 					</div>

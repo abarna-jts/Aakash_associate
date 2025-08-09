@@ -634,5 +634,52 @@
             font-size: 1.6rem;
         }
 
+
+    }
+
+    @media(max-width:680px) {
+        .content-wrapper {
+            display: block;
+        }
+
+        .company-types {
+            display: inline-grid;
+            grid-template-columns: repeat(1, 1fr);
+            gap: 25px;
+        }
+
+        .company-type {
+            margin-bottom: 15px;
+        }
+
+        #benefits h2 {
+            line-height: 30px;
+            margin-bottom: 15px;
+        }
+
+        .section {
+            padding: 1rem;
+        }
+
+        .documents-section {
+            padding: 1rem;
+        }
+
+        .includes-grid {
+            display: block;
+        }
+
+        .include-item {
+            margin-bottom: 15px;
+        }
+
+        .includes-cont {
+            display: block !important;
+        }
+
+        .documents-list li {
+            display: block !important;
+        }
+
         
     }
